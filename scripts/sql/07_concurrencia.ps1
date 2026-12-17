@@ -1,10 +1,11 @@
 ﻿# Prueba de concurrencia real: dos sesiones de sqlcmd en paralelo por escenario.
-# Uso (desde scripts/sql, después de ejecutar 00 a 06): .\07_concurrencia.ps1 [-Instancia ".\SQLEXPRESS"]
-param([string]$Instancia = ".\SQLEXPRESS")
+# Uso (desde scripts/sql, después de ejecutar 00 a 06): .\07_concurrencia.ps1 [-Instancia ".\SQLEXPRESS"] [-Salida <archivo>]
+# Solo se puede ejecutar una vez por carga de la base: después la reserva de prueba ya está confirmada.
+param([string]$Instancia = ".\SQLEXPRESS", [string]$Salida = "salidas\07_concurrencia.txt")
 $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 $base = @("-S", $Instancia, "-E", "-C", "-I", "-b", "-f", "i:65001,o:65001", "-W", "-s", "|")
-$salida = "salidas\07_concurrencia.txt"
+$salida = $Salida
 
 "@@PREPARAR" | Out-File -Encoding utf8 $salida
 & sqlcmd @base -i "07_concurrencia_preparar.sql" | Out-File -Encoding utf8 -Append $salida
