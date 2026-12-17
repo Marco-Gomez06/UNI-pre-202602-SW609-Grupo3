@@ -27,7 +27,7 @@ Antes de los dos últimos pasos deben ejecutarse `scripts\sql\ejecutar_todo.ps1`
 | `mermaid_png.js` | Convierte a PNG (carpeta `mermaid/`) los diagramas Mermaid de las figuras 2 a 12 |
 | `informe_docx.js` | Arma el informe en Word con formato APA 7: carátula, tabla de contenidos de 4 niveles, figuras, tablas y código |
 | `participacion_docx.js` | Informe de participación (Anexo C del curso); cumplimiento a tiempo y calificación máxima para los cuatro integrantes |
-| `keynote.js` | Presentación de 15 diapositivas; `apply_theme.js` aplica los colores del tema |
+| `keynote.js` | Presentación de 25 diapositivas con el contenido del guion (`docs/exposicion/guion-exposicion.md`), quién expone cada una y los resultados de las pruebas; las notas del orador se toman del guion. `apply_theme.js` aplica los colores del tema |
 | `inventario_objetos.sql` / `inventario_xlsx.ps1` | Leen del catálogo de SQL Server y de MongoDB los objetos creados, comprueban cada nombre contra su script y arman el inventario en Excel (tabla, dos tablas dinámicas nativas, resumen con fórmulas y guía) |
 | `evidencias_docx.js` | Arma el Word de evidencias con las salidas de `scripts/sql/salidas` y `scripts/mongo/salidas` y las capturas de `docs/evidencias` |
 | `word_pdf.ps1` / `ppt_pdf.ps1` | Abren el archivo en Word o PowerPoint, actualizan los campos y exportan a PDF |
