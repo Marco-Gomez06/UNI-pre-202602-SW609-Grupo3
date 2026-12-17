@@ -1,0 +1,311 @@
+﻿-- Script: 04_consultas_y_pruebas.sql
+-- Instancia: .\SQLEXPRESS
+-- Inicio: 17/12/2026 08:47:30  Fin: 17/12/2026 08:47:31
+-- Código de salida de sqlcmd: 0 (0 = sin errores)
+
+Changed database context to 'RutaAcademica'.
+@@C-01
+ciclo_sugerido|curso_codigo|curso_nombre|creditos|tipo|prereq_codigo|prereq_nombre
+--------------|------------|------------|--------|----|-------------|-------------
+1|MAT101|Cálculo I|4|Obligatorio|—|—
+2|SW501|Algoritmos y Estructura de Datos|4|Obligatorio|—|—
+3|SW502|Programación Orientada a Objetos|4|Obligatorio|—|—
+5|SW604|Base de Datos I|4|Obligatorio|SW501|Algoritmos y Estructura de Datos
+5|SW603|Ingeniería de Software I|4|Obligatorio|SW502|Programación Orientada a Objetos
+5|SW605|Redes de Computadoras|3|Obligatorio|—|—
+6|SW609|Sistemas de Gestión de Base de Datos|4|Obligatorio|SW604|Base de Datos I
+7|SW701|Ingeniería de Software II|4|Obligatorio|SW603|Ingeniería de Software I
+7|SW702|Seguridad Informática|3|Obligatorio|SW605|Redes de Computadoras
+9|SW801|Proyecto de Tesis I|4|Obligatorio|SW701|Ingeniería de Software II
+@@C-02
+curso_codigo|curso_nombre|codigo_seccion|docente|aula|vacantes_disponibles|vacantes_totales|modalidad|horario
+------------|------------|--------------|-------|----|--------------------|----------------|---------|-------
+SW609|Sistemas de Gestión de Base de Datos|B|María Elena Torres Gutiérrez|FIIS-A102|22|40|PRESENCIAL|Mar 14:00-16:00 | Jue 14:00-16:00
+SW609|Sistemas de Gestión de Base de Datos|A|Carlos Alberto Ramírez Flores|FIIS-A101|15|40|PRESENCIAL|Mar 10:00-12:00 | Jue 10:00-12:00
+@@C-03
+periodo|numero_turno|promedio_minimo|promedio_maximo|tope_creditos|inicio_turno|fin_turno
+-------|------------|---------------|---------------|-------------|------------|---------
+2026-2|1|14.00|20.00|28|21/07/2026 08:00|21/07/2026 23:59
+2026-2|2|12.00|13.99|26|22/07/2026 08:00|22/07/2026 23:59
+2026-2|3|10.00|11.99|24|23/07/2026 08:00|23/07/2026 23:59
+2026-2|4|8.00|9.99|20|24/07/2026 08:00|24/07/2026 23:59
+2026-2|5|.00|7.99|15|25/07/2026 08:00|25/07/2026 23:59
+@@C-04
+periodo|curso_codigo|curso_nombre|codigo_seccion|motivo|intentos_fallidos|vacantes_totales|vacantes_disponibles
+-------|------------|------------|--------------|------|-----------------|----------------|--------------------
+2026-2|SW604|Base de Datos I|A|SIN_VACANTES|3|40|10
+2026-2|SW609|Sistemas de Gestión de Base de Datos|A|SIN_VACANTES|3|40|15
+2026-2|SW609|Sistemas de Gestión de Base de Datos|B|SIN_VACANTES|1|40|22
+2026-2|SW501|Algoritmos y Estructura de Datos|A|SIN_VACANTES|1|50|30
+2026-2|SW604|Base de Datos I|A|RESERVA_VENCIDA|1|40|10
+@@C-06
+docente_codigo|docente_nombre|curso_codigo|codigo_seccion|dia|hora_inicio|hora_fin|tipo_sesion|aula
+--------------|--------------|------------|--------------|---|-----------|--------|-----------|----
+D-0101|Carlos Alberto Ramírez Flores|SW604|A|Lunes|08:00|10:00|TEORIA|FIIS-A101
+D-0101|Carlos Alberto Ramírez Flores|SW609|A|Martes|10:00|12:00|TEORIA|FIIS-A101
+D-0101|Carlos Alberto Ramírez Flores|SW604|A|Miércoles|08:00|10:00|PRACTICA|FIIS-A101
+D-0101|Carlos Alberto Ramírez Flores|SW609|A|Jueves|10:00|12:00|PRACTICA|FIIS-A101
+@@C-07
+curso_codigo|codigo_seccion|solicitante|aprobador|cantidad_solicitada|cantidad_aprobada|motivo|estado|fecha_solicitud|fecha_resolucion
+------------|--------------|-----------|---------|-------------------|-----------------|------|------|---------------|----------------
+SW609|A|gestion01@uni.edu.pe|admin@uni.edu.pe|10|10|Alta demanda insatisfecha: 15 estudiantes sin vacante en SW609-A|APROBADA|22/07/2026 09:00|22/07/2026 11:00
+@@C-09
+aula|nombre_aula|tipo|capacidad|dia|desde|hasta|curso_ocupante|codigo_seccion
+----|-----------|----|---------|---|-----|-----|--------------|--------------
+FIIS-A101|Aula A101|TEORIA|40|Lunes|08:00|10:00|SW604|A
+FIIS-A101|Aula A101|TEORIA|40|Martes|10:00|12:00|SW609|A
+FIIS-A101|Aula A101|TEORIA|40|Miércoles|08:00|10:00|SW604|A
+FIIS-A101|Aula A101|TEORIA|40|Jueves|10:00|12:00|SW609|A
+FIIS-A102|Aula A102|TEORIA|40|Lunes|14:00|16:00|SW603|C
+FIIS-A102|Aula A102|TEORIA|40|Martes|14:00|16:00|SW609|B
+FIIS-A102|Aula A102|TEORIA|40|Miércoles|14:00|16:00|SW603|C
+FIIS-A102|Aula A102|TEORIA|40|Jueves|14:00|16:00|SW609|B
+FIIS-B201|Aula B201|TEORIA|50|Lunes|10:00|12:00|SW501|A
+FIIS-B201|Aula B201|TEORIA|50|Miércoles|10:00|12:00|SW501|A
+FIIS-LAB01|Laboratorio Lab-01|LABORATORIO|30|Martes|08:00|10:00|SW502|A
+FIIS-LAB01|Laboratorio Lab-01|LABORATORIO|30|Viernes|08:00|10:00|SW502|A
+@@C-11
+periodo|curso_codigo|curso_nombre|creditos|vez_que_lo_lleva|nota_final|estado|docente_seccion
+-------|------------|------------|--------|----------------|----------|------|---------------
+2025-2|SW604|Base de Datos I|4|1|13.00|APROBADO|Carlos Alberto Ramírez Flores
+2026-1|SW609|Sistemas de Gestión de Base de Datos|4|1|9.50|DESAPROBADO|María Elena Torres Gutiérrez
+2026-2|SW609|Sistemas de Gestión de Base de Datos|4|2|NULL|MATRICULADO|Carlos Alberto Ramírez Flores
+@@C-12
+tipo|curso_codigo|codigo_seccion|estado|vencimiento|nota_final
+----|------------|--------------|------|-----------|----------
+MATRÍCULA|SW609|A|MATRICULADO|NULL|NULL
+RESERVA|SW609|A|CONFIRMADA|22/07/2026 08:25|NULL
+@@C-13
+curso_codigo|curso_nombre|segunda_matricula|tercera_matricula|cuarta_matricula|total_repeticiones
+------------|------------|-----------------|-----------------|----------------|------------------
+SW501|Algoritmos y Estructura de Datos|3|1|0|4
+SW609|Sistemas de Gestión de Base de Datos|3|1|0|4
+SW604|Base de Datos I|2|1|0|3
+SW502|Programación Orientada a Objetos|1|0|0|1
+@@C-16
+cod_estudiante|estudiante|estado_academico|nota_promedio_parcial|porcentaje_asistencia|nivel_riesgo|ultima_actualizacion|alerta_motivo|alerta_estado
+--------------|----------|----------------|---------------------|---------------------|------------|--------------------|-------------|-------------
+20191235B|Rodrigo Silva Paredes|REGULAR|10.38|50.00|ALTO|17/12/2026 08:47|AMBOS|ACTIVA
+20191238E|Gabriela Rojas Ccencho|REGULAR|15.00|100.00|BAJO|17/12/2026 08:47|—|—
+20191234A|Lucía Mendoza Torres|REGULAR|17.25|100.00|BAJO|17/12/2026 08:47|—|—
+20201104J|Andrea Poma Chávez|REGULAR|NULL|NULL|NULL|NULL|—|—
+@@C-17
+cod_estudiante|estudiante|total_sesiones|presencias|ausencias|pct_asistencia|estado_asistencia
+--------------|----------|--------------|----------|---------|--------------|-----------------
+20191235B|Rodrigo Silva Paredes|6|3|3|50.00|RIESGO
+20191238E|Gabriela Rojas Ccencho|6|6|0|100.00|OK
+20191234A|Lucía Mendoza Torres|6|6|0|100.00|OK
+@@C-18
+evaluacion|fecha|peso_porcentual|estudiantes_evaluados|nota_minima|nota_maxima|nota_promedio|bajo_umbral
+----------|-----|---------------|---------------------|-----------|-----------|-------------|-----------
+Práctica Calificada 1|05/09/2026|15.00|3|12.00|16.00|14.33|0
+Práctica Calificada 2|10/10/2026|15.00|3|11.50|17.00|14.17|0
+Examen Parcial|17/10/2026|30.00|3|9.00|18.00|14.17|1
+Práctica Calificada 3|07/11/2026|15.00|0|NULL|NULL|NULL|0
+Examen Final|21/11/2026|25.00|0|NULL|NULL|NULL|0
+@@C-19
+tutor|cod_estudiante|estudiante|curso_codigo|codigo_seccion|motivo|nota_promedio_parcial|porcentaje_asistencia|nivel_riesgo|fecha_alerta
+-----|--------------|----------|------------|--------------|------|---------------------|---------------------|------------|------------
+Carlos Alberto Ramírez Flores|20191235B|Rodrigo Silva Paredes|SW609|A|AMBOS|10.38|50.00|ALTO|18/10/2026 06:05
+@@C-20
+tutor_codigo|tutor|periodo|estudiantes_asignados|total_sesiones|minutos_tutoria|sesiones_con_compromisos|duracion_promedio_min
+------------|-----|-------|---------------------|--------------|---------------|------------------------|---------------------
+D-0102|María Elena Torres Gutiérrez|2026-2|3|2|105|2|52
+D-0101|Carlos Alberto Ramírez Flores|2026-2|2|1|60|1|60
+@@C-05
+caso|puede_matricular|mensaje
+----|----------------|-------
+Lucía -> SW609|1|El estudiante cumple todos los prerrequisitos.
+caso|puede_matricular|mensaje
+----|----------------|-------
+Nicolás -> SW603|0|Prerrequisito(s) pendiente(s): SW502.
+@@C-21
+ciclo_sugerido|curso_codigo|curso_nombre|matriculas_cerradas|aprobados|desaprobados|tasa_aprobacion|cursos_que_desbloquea|desbloquea
+--------------|------------|------------|-------------------|---------|------------|---------------|---------------------|----------
+6|SW609|Sistemas de Gestión de Base de Datos|4|0|4|.00|0|—
+2|SW501|Algoritmos y Estructura de Datos|12|8|4|66.67|1|SW604
+3|SW502|Programación Orientada a Objetos|3|2|1|66.67|1|SW603
+@@C-21-ERR
+error_numero|error_mensaje
+------------|-------------
+50100|sp_reporte_cursos_cuello_botella: El plan de estudios indicado no existe.
+@@C-22
+ciclo_sugerido|curso_codigo|curso_nombre|creditos|prerrequisitos|observacion
+--------------|------------|------------|--------|--------------|-----------
+1|MAT101|Cálculo I|4|—|Curso de entrada: no tiene prerrequisitos
+2|SW501|Algoritmos y Estructura de Datos|4|—|Curso de entrada: no tiene prerrequisitos
+3|SW502|Programación Orientada a Objetos|4|—|Curso de entrada: no tiene prerrequisitos
+5|SW603|Ingeniería de Software I|4|SW502|Secuencia correcta
+5|SW604|Base de Datos I|4|SW501|Secuencia correcta
+5|SW605|Redes de Computadoras|3|—|Curso de entrada: no tiene prerrequisitos
+6|SW609|Sistemas de Gestión de Base de Datos|4|SW604|Secuencia correcta
+7|SW701|Ingeniería de Software II|4|SW603|Secuencia correcta
+7|SW702|Seguridad Informática|3|SW605|Secuencia correcta
+9|SW801|Proyecto de Tesis I|4|SW701|Secuencia correcta
+cursos_revisados|cursos_de_entrada|alertas
+----------------|-----------------|-------
+10|4|0
+@@T-01
+error_numero|error_mensaje
+------------|-------------
+50201|RF-02: la relación forma un ciclo de prerrequisitos que vuelve al curso SW501.
+relaciones_sw501_exige_sw609
+----------------------------
+0
+@@C-08
+codigo|estudiante|creditos_matriculados
+------|----------|---------------------
+20201107M|Nicolás Cárdenas Soto|8
+20191234A|Lucía Mendoza Torres|4
+20191235B|Rodrigo Silva Paredes|4
+20191236C|Valeria Castro Quispe|4
+20191237D|Sebastián Flores Mamani|4
+20191238E|Gabriela Rojas Ccencho|4
+@@C-10
+seccion_id|vacantes_totales|vacantes_disponibles
+----------|----------------|--------------------
+14|35|13
+resultado|vacantes_agregadas
+---------|------------------
+Ampliación aprobada|5
+seccion_id|vacantes_totales|vacantes_disponibles
+----------|----------------|--------------------
+14|40|18
+@@C-10-ERR
+error_numero|error_mensaje
+------------|-------------
+50202|RN-07: la sección 3 tendría 50 vacantes, pero el aula FIIS-A101 solo tiene aforo para 40.
+ampliacion_vacantes_id|estado|cantidad_aprobada
+----------------------|------|-----------------
+3|PENDIENTE|NULL
+@@C-23
+curso_codigo|codigo_seccion|docente|aula|aforo_aula|vacantes_totales|pct_ocupacion|intentos_fallidos|estudiantes_afectados|por_reserva_vencida|vacantes_ya_ampliadas|recomendacion
+------------|--------------|-------|----|----------|----------------|-------------|-----------------|---------------------|-------------------|---------------------|-------------
+SW604|A|Ramírez Flores|FIIS-A101|40|40|75.00|4|4|1|0|Aula al límite: abrir una nueva sección
+SW609|A|Ramírez Flores|FIIS-A101|40|40|62.50|3|3|0|10|Aula al límite: abrir una nueva sección
+@@C-23-ERR
+error_numero|error_mensaje
+------------|-------------
+50300|sp_reporte_secciones_criticas: El periodo indicado no existe.
+@@C-24
+docente_codigo|docente|regimen|secciones|horas_semana|cruces|estado|detalle
+--------------|-------|-------|---------|------------|------|------|-------
+D-0104|Ana Lucía Huamán Rojas|TIEMPO_COMPLETO|2|8.0|0|CARGA ADECUADA|Usa 8.0 de 20 h disponibles
+D-0101|Carlos Alberto Ramírez Flores|TIEMPO_COMPLETO|2|8.0|0|CARGA ADECUADA|Usa 8.0 de 20 h disponibles
+D-0103|Jorge Luis Vega Palacios|TIEMPO_PARCIAL|1|4.0|0|CARGA ADECUADA|Usa 4.0 de 10 h disponibles
+D-0102|María Elena Torres Gutiérrez|TIEMPO_COMPLETO|1|4.0|0|CARGA ADECUADA|Usa 4.0 de 20 h disponibles
+D-0105|Pedro Salinas Cueva|TIEMPO_PARCIAL|0|.0|0|SIN CARGA|Disponible para asumir secciones
+@@T-02
+error_numero|error_mensaje
+------------|-------------
+50202|RN-07: la sección 1 tendría 60 vacantes, pero el aula FIIS-A101 solo tiene aforo para 40.
+seccion_id|vacantes_totales
+----------|----------------
+1|40
+@@T-03
+auditoria_id|usuario_id|registro_afectado|operacion|detalle
+------------|----------|-----------------|---------|-------
+4|2|2|UPDATE|Estado: PENDIENTE -> APROBADA; cantidad aprobada: 5
+5|2|3|INSERT|Solicitud de 10 vacante(s) para la sección 3. Motivo: Prueba: ampliación que excede el aforo del aula A101
+@@C-14
+paso|reserva_id|mensaje
+----|----------|-------
+Diego: reserva SW502-A|10|Vacante reservada hasta las 09:15.
+paso|resultado|mensaje
+----|---------|-------
+Diego: confirma SW502-A|1|Matrícula confirmada (vez n.° 1 en el curso).
+paso|resultado|mensaje
+----|---------|-------
+Nicolás: confirma SW603-C|0|Prerrequisito(s) pendiente(s): SW502.
+paso|resultado|mensaje
+----|---------|-------
+Ximena: confirma tarde|0|La reserva venció: la vacante será liberada (RN-09).
+paso|estado_reserva|matriculas_creadas
+----|--------------|------------------
+Ximena: estado tras el rechazo|ACTIVA|0
+paso|resultado|mensaje
+----|---------|-------
+Diego: segunda confirmación|0|La reserva no está activa (ya fue confirmada, vencida o cancelada).
+@@T-04
+auditoria_id|usuario_id|registro_afectado|operacion|detalle
+------------|----------|-----------------|---------|-------
+7|11|48|INSERT|antes: — | después: {"estudiante_id":6,"seccion_id":13,"estado":"MATRICULADO","numero_matricula_curso":1}
+@@C-15
+codigo|estudiante|pp_almacenado|pp_calculado
+------|----------|-------------|------------
+20201104J|Andrea Poma Chávez|16.40|17.75
+20191234A|Lucía Mendoza Torres|15.50|16.50
+20191238E|Gabriela Rojas Ccencho|14.10|15.50
+20201108N|Ximena Quispe Arias|14.70|14.75
+20201110Q|Renata Villanueva Paz|13.60|14.50
+20201101F|Diego Paredes Luna|13.20|13.75
+@@C-25
+curso_codigo|curso_nombre|matriculas|estudiantes|repitentes|max_veces|desaprobaciones|repitentes_sin_tutor
+------------|------------|----------|-----------|----------|---------|---------------|--------------------
+SW609|Sistemas de Gestión de Base de Datos|12|8|3|3|4|0
+SW501|Algoritmos y Estructura de Datos|14|10|3|3|4|2
+SW604|Base de Datos I|14|11|2|3|3|0
+@@C-25-ERR
+error_numero|error_mensaje
+------------|-------------
+50500|sp_reporte_cursos_repitencia: El mínimo de repitentes debe ser al menos 1.
+@@C-26
+seccion_id|vacantes_disponibles
+----------|--------------------
+1|15
+13|11
+14|16
+reserva_id|estudiante|curso|seccion|vencio|accion
+----------|----------|-----|-------|------|------
+7|20201101F|SW609|A|2026-07-21 09:15:00.000|Cupo liberado; ya está matriculado en otra sección del curso
+12|20201108N|SW603|C|2026-07-21 10:15:00.000|Cupo liberado; se registró demanda insatisfecha
+6|20201106L|SW609|A|2026-07-22 10:15:00.000|Cupo liberado; se registró demanda insatisfecha
+11|20201107M|SW603|C|2026-07-23 09:35:00.000|Cupo liberado; se registró demanda insatisfecha
+8|20201109P|SW502|A|2026-07-23 10:15:00.000|Cupo liberado; se registró demanda insatisfecha
+fecha_corte|reservas_liberadas|demandas_registradas|errores
+-----------|------------------|--------------------|-------
+2026-07-31 18:00:00.000|5|4|0
+seccion_id|vacantes_disponibles
+----------|--------------------
+1|17
+13|12
+14|18
+@@C-27
+curso_codigo|codigo_seccion|docente|estudiantes_medidos|riesgo_alto|riesgo_medio|pct_en_riesgo|nota_media|asistencia_media
+------------|--------------|-------|-------------------|-----------|------------|-------------|----------|----------------
+SW604|A|Ramírez Flores|3|1|1|66.67|10.40|72.22
+@@C-28
+estudiante|curso|nivel_riesgo|nota|asistencia|notificado_a|accion
+----------|-----|------------|----|----------|------------|------
+20191235B|SW609|ALTO|10.38|50.00|Ramírez Flores (tutor)|Ya tenía una alerta activa: no se duplica
+20191236C|SW609|ALTO|9.85|66.67|Torres Gutiérrez (tutor)|Ya tenía una alerta activa: no se duplica
+20191237D|SW609|ALTO|8.05|33.33|Torres Gutiérrez (tutor)|Ya tenía una alerta activa: no se duplica
+20201103H|SW501|ALTO|8.42|50.00|Vega Palacios (docente, sin tutor asignado)|Alerta creada por AMBOS
+20201105K|SW604|ALTO|7.00|33.33|Torres Gutiérrez (tutor)|Alerta creada por AMBOS
+20201102G|SW604|MEDIO|10.07|83.33|Ramírez Flores (tutor)|Alerta creada por NOTA_BAJA
+estudiantes_en_riesgo|alertas_creadas
+---------------------|---------------
+6|3
+@@T-05
+matricula_id|nota_promedio_parcial|porcentaje_asistencia|nivel_riesgo
+------------|---------------------|---------------------|------------
+38|10.07|83.33|MEDIO
+matricula_id|nota_promedio_parcial|porcentaje_asistencia|nivel_riesgo
+------------|---------------------|---------------------|------------
+38|11.85|83.33|BAJO
+@@T-06
+matricula_id|nota_promedio_parcial|porcentaje_asistencia|nivel_riesgo
+------------|---------------------|---------------------|------------
+matricula_id|nota_promedio_parcial|porcentaje_asistencia|nivel_riesgo
+------------|---------------------|---------------------|------------
+42|NULL|33.33|MEDIO
+@@FK-SECCION
+caso|resultado|detalle
+----|---------|-------
+Nota con matrícula de otra sección|RECHAZADA|The INSERT statement conflicted with the FOREIGN KEY constraint "FK_calificacion_matricula". The conflict occurred in database "RutaAcademica", table "dbo.matricula".
+caso|resultado|detalle
+----|---------|-------
+Asistencia de otra sección|RECHAZADA|The INSERT statement conflicted with the FOREIGN KEY constraint "FK_asistencia_sesion_clase". The conflict occurred in database "RutaAcademica", table "dbo.sesion_clase".
+calificaciones_inconsistentes|asistencias_inconsistentes
+-----------------------------|--------------------------
+0|0

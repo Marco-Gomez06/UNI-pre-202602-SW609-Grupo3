@@ -1,0 +1,6 @@
+﻿-- Script: 00_reset.sql
+-- Instancia: .\SQLEXPRESS
+-- Inicio: 17/12/2026 08:47:28  Fin: 17/12/2026 08:47:28
+-- Código de salida de sqlcmd: 0 (0 = sin errores)
+
+Changed database context to 'master'.

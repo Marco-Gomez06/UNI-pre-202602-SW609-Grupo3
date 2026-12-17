@@ -1,6 +1,9 @@
 # UNI-pre-202602-SW609-Grupo3
 
 ## Tabla de Contenido
+- [Carátula](./preliminares/caratula.md)
+- [Registro de versiones del informe](./preliminares/registro-versiones.md)
+- [Student Outcome](./preliminares/student-outcome.md)
 - [1. Introducción](./1/1.md)
 	- [1.1. Startup profile](./1/1.1/1.1.md)
 		- [1.1.1. Descripción del startup](./1/1.1/1.1.1/1.1.1.md)
@@ -34,6 +37,10 @@
 			- [3.3.1.3. Módulo 3 (MUÑOZ)](./3/3.3/3.3.1/3.3.1.3/3.3.1.3.md)
 			- [3.3.1.4. Módulo 4 (PAUCAR)](./3/3.3/3.3.1/3.3.1.4/3.3.1.4.md)
 			- [3.3.1.5. Módulo Transversal](./3/3.3/3.3.1/3.3.1.5/3.3.1.5.md)
+	- [3.4. Enfoque no relacional](./3/3.4/3.4.md)
+		- [3.4.1. Colecciones](./3/3.4/3.4.1/3.4.1.md)
+		- [3.4.2. Validación de esquema](./3/3.4/3.4.2/3.4.2.md)
+		- [3.4.3. Patrones de modelo de datos](./3/3.4/3.4.3/3.4.3.md)
 - [4. Implementación de base de datos](./4/4.md)
 	- [4.1. Sistema de gestión de base de datos](./4/4.1/4.1.md)
 		- [4.1.1. Evaluación y elección del SGBD relacional](./4/4.1/4.1.1/4.1.1.md)
@@ -60,3 +67,10 @@
 			- [4.4.2.2. Módulo 2 (GOMEZ)](./4/4.4/4.4.2/4.4.2.2/4.4.2.2.md)
 			- [4.4.2.3. Módulo 3 (MUÑOZ)](./4/4.4/4.4.2/4.4.2.3/4.4.2.3.md)
 			- [4.4.2.4. Módulo 4 (PAUCAR)](./4/4.4/4.4.2/4.4.2.4/4.4.2.4.md)
+- [Conclusiones](./conclusiones/conclusiones.md)
+	- [Conclusiones y recomendaciones](./conclusiones/conclusiones.md#conclusiones-y-recomendaciones)
+- [Bibliografía](./bibliografia/bibliografia.md)
+- [Anexos](./anexos/anexos.md)
+	- [Anexo A. Videos de entrevistas](./anexos/anexo-a.md)
+	- [Anexo B. Scripts y modelos de la base de datos](./anexos/anexo-b.md)
+	- [Anexo C. Evidencias de instalación y ejecución](./anexos/anexo-c.md)

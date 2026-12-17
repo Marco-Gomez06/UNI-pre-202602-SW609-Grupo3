@@ -1,0 +1,725 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "originX": 0,
+    "originY": 0,
+    "zoomLevel": 1,
+    "show": 292,
+    "database": 2,
+    "databaseName": "RutaAcademica",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "lockSettings": 63,
+    "width": 2000,
+    "height": 2000
+  },
+  "doc": {
+    "tableIds": [
+      "ac45a1f124975590954070453",
+      "0180e0dab1e5c73ad8e794c21",
+      "9577416056618a6b9d844144f",
+      "8a677b9048dce87341bd935a8",
+      "93a21260bfed1aaa0b9961448",
+      "8c1873ed3ff0b6e39b664d766",
+      "d17b36741cb13b88e169e4e14"
+    ],
+    "relationshipIds": [
+      "c9bbc88f3f193968b7b806d84",
+      "0073aef10505de00637ef1825",
+      "826d06cf5d11bd8e9d4a5a4e7",
+      "0cb1016ec472bedfc3b193fdc",
+      "9da9cf97766af1920aa5381e3",
+      "ff5a5feba2cb0ec547b9f2f71",
+      "30e72a10570adda48e07d4b1b",
+      "739e252e63dcc6ac1643515be",
+      "8e22680ccaec491f70e701e55",
+      "d89ccccdbbc09b5f08fd66f5b"
+    ],
+    "indexIds": [],
+    "tableGroupIds": []
+  },
+  "collections": {
+    "tableEntities": {
+      "ac45a1f124975590954070453": {
+        "id": "ac45a1f124975590954070453",
+        "name": "usuario",
+        "columnIds": [
+          "78e90bdb9b8c1c328c15cc09c",
+          "20fa782101915f50662b7024d",
+          "6cccfbc38ee3fe15987c655a7",
+          "f16b5a59bb7aa9ec0f05adf52",
+          "0b4971e3e341eccc886869693"
+        ],
+        "ui": {
+          "x": 351.4,
+          "y": 406
+        }
+      },
+      "0180e0dab1e5c73ad8e794c21": {
+        "id": "0180e0dab1e5c73ad8e794c21",
+        "name": "plan_estudio",
+        "columnIds": [
+          "79721f51e344706695b64dbc5",
+          "d04963abf79f1de93a789b421",
+          "000ed47a1326a307b5f1fe6f4",
+          "09aab228ff77759764f6f01c9",
+          "10445965b8c4d2bc1979da2c0",
+          "66a43951776ed75c8508deb8c"
+        ],
+        "ui": {
+          "x": 1007,
+          "y": 50
+        }
+      },
+      "9577416056618a6b9d844144f": {
+        "id": "9577416056618a6b9d844144f",
+        "name": "seccion",
+        "columnIds": [
+          "6f40d91df3355e02b8290453a",
+          "72e05b8ab7d295059182300d6",
+          "b8b80560a35ea14a016c189ea",
+          "b2bbc95c6a6ea5ab53079f281",
+          "1ae99589732831dfca0371ffe",
+          "8896faf1477a1c0d4e60853e3",
+          "f4bd9cbcc63b4558dec74bd0d",
+          "580b15e6483e8e0f652037c4b",
+          "0c424d805647abc5824aabf0c"
+        ],
+        "ui": {
+          "x": 384.4,
+          "y": 50
+        }
+      },
+      "8a677b9048dce87341bd935a8": {
+        "id": "8a677b9048dce87341bd935a8",
+        "name": "estudiante",
+        "columnIds": [
+          "86d21087ce017650d6b79373a",
+          "dc56fc4c2c39be47c27f5fa61",
+          "19a84311078c90b314f72b72a",
+          "b245e0494ba6eb8db7b08afd9",
+          "fd23b94093c627b0cc2658786",
+          "d484b6aa42e704e38933061c7",
+          "1eef6907faf7afa0d60b70229",
+          "0c9daa0ad451bd6b4a961f982",
+          "e0ffbe17992bf336178096815"
+        ],
+        "ui": {
+          "x": 699,
+          "y": 50
+        }
+      },
+      "93a21260bfed1aaa0b9961448": {
+        "id": "93a21260bfed1aaa0b9961448",
+        "name": "demanda_insatisfecha",
+        "columnIds": [
+          "3605bfec7c7cec03e7e914f8f",
+          "6698d826f9cd2085859ca2b08",
+          "8807a53c95de51591741a71af",
+          "68e6f6b91d9d38f65fb9ffcfb",
+          "126d454d4f0de904dd51c519b"
+        ],
+        "ui": {
+          "x": 672.5999999999999,
+          "y": 406
+        }
+      },
+      "8c1873ed3ff0b6e39b664d766": {
+        "id": "8c1873ed3ff0b6e39b664d766",
+        "name": "reserva_vacante",
+        "columnIds": [
+          "026d44e4d774e535153dc470c",
+          "508fa622669cde1ffcd74477e",
+          "a191d4fecd7190e8412471429",
+          "05a6852cb381697375e946ea7",
+          "7200b752a519b1abe29a0c525",
+          "c83feb83d23e730c65c6969fd"
+        ],
+        "ui": {
+          "x": 50,
+          "y": 406
+        }
+      },
+      "d17b36741cb13b88e169e4e14": {
+        "id": "d17b36741cb13b88e169e4e14",
+        "name": "matricula",
+        "columnIds": [
+          "0596d99f74ad8ec2c6004398d",
+          "239dc9125f2967794de889dea",
+          "d540dd2dc7189e88ee29a56f0",
+          "498c3cc3c68331247415b5bf1",
+          "be2ba2bfae130b33972ded86e",
+          "039ea13150d6273167514219e",
+          "ba77fc626fc7c6913e0a287ba",
+          "fb2b50a41e59d5c9f76a43840",
+          "8946d5f6bbc4c6d3e496fd16d",
+          "389d2f262c38a0cd302d1f584",
+          "8cd03efe2e80fe840a8caab7f"
+        ],
+        "ui": {
+          "x": 50,
+          "y": 50
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "78e90bdb9b8c1c328c15cc09c": {
+        "id": "78e90bdb9b8c1c328c15cc09c",
+        "tableId": "ac45a1f124975590954070453",
+        "name": "usuario_id",
+        "dataType": "INT",
+        "options": 11
+      },
+      "20fa782101915f50662b7024d": {
+        "id": "20fa782101915f50662b7024d",
+        "tableId": "ac45a1f124975590954070453",
+        "name": "correo_institucional",
+        "dataType": "VARCHAR(100)",
+        "options": 12
+      },
+      "6cccfbc38ee3fe15987c655a7": {
+        "id": "6cccfbc38ee3fe15987c655a7",
+        "tableId": "ac45a1f124975590954070453",
+        "name": "contrasena_hash",
+        "dataType": "VARCHAR(255)",
+        "options": 8
+      },
+      "f16b5a59bb7aa9ec0f05adf52": {
+        "id": "f16b5a59bb7aa9ec0f05adf52",
+        "tableId": "ac45a1f124975590954070453",
+        "name": "rol",
+        "dataType": "VARCHAR(20)",
+        "options": 8
+      },
+      "0b4971e3e341eccc886869693": {
+        "id": "0b4971e3e341eccc886869693",
+        "tableId": "ac45a1f124975590954070453",
+        "name": "activo",
+        "dataType": "BIT",
+        "options": 8
+      },
+      "79721f51e344706695b64dbc5": {
+        "id": "79721f51e344706695b64dbc5",
+        "tableId": "0180e0dab1e5c73ad8e794c21",
+        "name": "plan_estudio_id",
+        "dataType": "INT",
+        "options": 11
+      },
+      "d04963abf79f1de93a789b421": {
+        "id": "d04963abf79f1de93a789b421",
+        "tableId": "0180e0dab1e5c73ad8e794c21",
+        "name": "facultad_id",
+        "dataType": "INT",
+        "options": 8
+      },
+      "000ed47a1326a307b5f1fe6f4": {
+        "id": "000ed47a1326a307b5f1fe6f4",
+        "tableId": "0180e0dab1e5c73ad8e794c21",
+        "name": "nombre_carrera",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "09aab228ff77759764f6f01c9": {
+        "id": "09aab228ff77759764f6f01c9",
+        "tableId": "0180e0dab1e5c73ad8e794c21",
+        "name": "total_creditos",
+        "dataType": "INT",
+        "options": 8
+      },
+      "10445965b8c4d2bc1979da2c0": {
+        "id": "10445965b8c4d2bc1979da2c0",
+        "tableId": "0180e0dab1e5c73ad8e794c21",
+        "name": "numero_ciclos",
+        "dataType": "INT",
+        "options": 8
+      },
+      "66a43951776ed75c8508deb8c": {
+        "id": "66a43951776ed75c8508deb8c",
+        "tableId": "0180e0dab1e5c73ad8e794c21",
+        "name": "estado",
+        "dataType": "VARCHAR(20)",
+        "options": 8
+      },
+      "6f40d91df3355e02b8290453a": {
+        "id": "6f40d91df3355e02b8290453a",
+        "tableId": "9577416056618a6b9d844144f",
+        "name": "seccion_id",
+        "dataType": "INT",
+        "options": 11
+      },
+      "72e05b8ab7d295059182300d6": {
+        "id": "72e05b8ab7d295059182300d6",
+        "tableId": "9577416056618a6b9d844144f",
+        "name": "curso_id",
+        "dataType": "INT",
+        "options": 8
+      },
+      "b8b80560a35ea14a016c189ea": {
+        "id": "b8b80560a35ea14a016c189ea",
+        "tableId": "9577416056618a6b9d844144f",
+        "name": "ciclo_academico_id",
+        "dataType": "INT",
+        "options": 8
+      },
+      "b2bbc95c6a6ea5ab53079f281": {
+        "id": "b2bbc95c6a6ea5ab53079f281",
+        "tableId": "9577416056618a6b9d844144f",
+        "name": "docente_id",
+        "dataType": "INT",
+        "options": 8
+      },
+      "1ae99589732831dfca0371ffe": {
+        "id": "1ae99589732831dfca0371ffe",
+        "tableId": "9577416056618a6b9d844144f",
+        "name": "aula_id",
+        "dataType": "INT",
+        "options": 8
+      },
+      "8896faf1477a1c0d4e60853e3": {
+        "id": "8896faf1477a1c0d4e60853e3",
+        "tableId": "9577416056618a6b9d844144f",
+        "name": "codigo_seccion",
+        "dataType": "VARCHAR(10)",
+        "options": 8
+      },
+      "f4bd9cbcc63b4558dec74bd0d": {
+        "id": "f4bd9cbcc63b4558dec74bd0d",
+        "tableId": "9577416056618a6b9d844144f",
+        "name": "vacantes_totales",
+        "dataType": "INT",
+        "options": 8
+      },
+      "580b15e6483e8e0f652037c4b": {
+        "id": "580b15e6483e8e0f652037c4b",
+        "tableId": "9577416056618a6b9d844144f",
+        "name": "vacantes_disponibles",
+        "dataType": "INT",
+        "options": 8
+      },
+      "0c424d805647abc5824aabf0c": {
+        "id": "0c424d805647abc5824aabf0c",
+        "tableId": "9577416056618a6b9d844144f",
+        "name": "modalidad",
+        "dataType": "VARCHAR(20)",
+        "options": 8
+      },
+      "86d21087ce017650d6b79373a": {
+        "id": "86d21087ce017650d6b79373a",
+        "tableId": "8a677b9048dce87341bd935a8",
+        "name": "estudiante_id",
+        "dataType": "INT",
+        "options": 11
+      },
+      "dc56fc4c2c39be47c27f5fa61": {
+        "id": "dc56fc4c2c39be47c27f5fa61",
+        "tableId": "8a677b9048dce87341bd935a8",
+        "name": "usuario_id",
+        "dataType": "INT",
+        "options": 12
+      },
+      "19a84311078c90b314f72b72a": {
+        "id": "19a84311078c90b314f72b72a",
+        "tableId": "8a677b9048dce87341bd935a8",
+        "name": "plan_estudio_id",
+        "dataType": "INT",
+        "options": 8
+      },
+      "b245e0494ba6eb8db7b08afd9": {
+        "id": "b245e0494ba6eb8db7b08afd9",
+        "tableId": "8a677b9048dce87341bd935a8",
+        "name": "codigo",
+        "dataType": "VARCHAR(20)",
+        "options": 12
+      },
+      "fd23b94093c627b0cc2658786": {
+        "id": "fd23b94093c627b0cc2658786",
+        "tableId": "8a677b9048dce87341bd935a8",
+        "name": "nombres",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "d484b6aa42e704e38933061c7": {
+        "id": "d484b6aa42e704e38933061c7",
+        "tableId": "8a677b9048dce87341bd935a8",
+        "name": "apellidos",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "1eef6907faf7afa0d60b70229": {
+        "id": "1eef6907faf7afa0d60b70229",
+        "tableId": "8a677b9048dce87341bd935a8",
+        "name": "ciclo_actual",
+        "dataType": "INT",
+        "options": 8
+      },
+      "0c9daa0ad451bd6b4a961f982": {
+        "id": "0c9daa0ad451bd6b4a961f982",
+        "tableId": "8a677b9048dce87341bd935a8",
+        "name": "promedio_ponderado",
+        "dataType": "DECIMAL(4,2)",
+        "options": 8
+      },
+      "e0ffbe17992bf336178096815": {
+        "id": "e0ffbe17992bf336178096815",
+        "tableId": "8a677b9048dce87341bd935a8",
+        "name": "estado_academico",
+        "dataType": "VARCHAR(30)",
+        "options": 8
+      },
+      "3605bfec7c7cec03e7e914f8f": {
+        "id": "3605bfec7c7cec03e7e914f8f",
+        "tableId": "93a21260bfed1aaa0b9961448",
+        "name": "demanda_insatisfecha_id",
+        "dataType": "INT",
+        "options": 11
+      },
+      "6698d826f9cd2085859ca2b08": {
+        "id": "6698d826f9cd2085859ca2b08",
+        "tableId": "93a21260bfed1aaa0b9961448",
+        "name": "seccion_id",
+        "dataType": "INT",
+        "options": 8
+      },
+      "8807a53c95de51591741a71af": {
+        "id": "8807a53c95de51591741a71af",
+        "tableId": "93a21260bfed1aaa0b9961448",
+        "name": "estudiante_id",
+        "dataType": "INT",
+        "options": 8
+      },
+      "68e6f6b91d9d38f65fb9ffcfb": {
+        "id": "68e6f6b91d9d38f65fb9ffcfb",
+        "tableId": "93a21260bfed1aaa0b9961448",
+        "name": "fecha_intento",
+        "dataType": "DATETIME",
+        "options": 8
+      },
+      "126d454d4f0de904dd51c519b": {
+        "id": "126d454d4f0de904dd51c519b",
+        "tableId": "93a21260bfed1aaa0b9961448",
+        "name": "motivo",
+        "dataType": "VARCHAR(30)",
+        "options": 8
+      },
+      "026d44e4d774e535153dc470c": {
+        "id": "026d44e4d774e535153dc470c",
+        "tableId": "8c1873ed3ff0b6e39b664d766",
+        "name": "reserva_vacante_id",
+        "dataType": "INT",
+        "options": 11
+      },
+      "508fa622669cde1ffcd74477e": {
+        "id": "508fa622669cde1ffcd74477e",
+        "tableId": "8c1873ed3ff0b6e39b664d766",
+        "name": "estudiante_id",
+        "dataType": "INT",
+        "options": 8
+      },
+      "a191d4fecd7190e8412471429": {
+        "id": "a191d4fecd7190e8412471429",
+        "tableId": "8c1873ed3ff0b6e39b664d766",
+        "name": "seccion_id",
+        "dataType": "INT",
+        "options": 8
+      },
+      "05a6852cb381697375e946ea7": {
+        "id": "05a6852cb381697375e946ea7",
+        "tableId": "8c1873ed3ff0b6e39b664d766",
+        "name": "fecha_reserva",
+        "dataType": "DATETIME",
+        "options": 8
+      },
+      "7200b752a519b1abe29a0c525": {
+        "id": "7200b752a519b1abe29a0c525",
+        "tableId": "8c1873ed3ff0b6e39b664d766",
+        "name": "fecha_vencimiento",
+        "dataType": "DATETIME",
+        "options": 8
+      },
+      "c83feb83d23e730c65c6969fd": {
+        "id": "c83feb83d23e730c65c6969fd",
+        "tableId": "8c1873ed3ff0b6e39b664d766",
+        "name": "estado",
+        "dataType": "VARCHAR(20)",
+        "options": 8
+      },
+      "0596d99f74ad8ec2c6004398d": {
+        "id": "0596d99f74ad8ec2c6004398d",
+        "tableId": "d17b36741cb13b88e169e4e14",
+        "name": "matricula_id",
+        "dataType": "INT",
+        "options": 11
+      },
+      "239dc9125f2967794de889dea": {
+        "id": "239dc9125f2967794de889dea",
+        "tableId": "d17b36741cb13b88e169e4e14",
+        "name": "estudiante_id",
+        "dataType": "INT",
+        "options": 8
+      },
+      "d540dd2dc7189e88ee29a56f0": {
+        "id": "d540dd2dc7189e88ee29a56f0",
+        "tableId": "d17b36741cb13b88e169e4e14",
+        "name": "seccion_id",
+        "dataType": "INT",
+        "options": 8
+      },
+      "498c3cc3c68331247415b5bf1": {
+        "id": "498c3cc3c68331247415b5bf1",
+        "tableId": "d17b36741cb13b88e169e4e14",
+        "name": "reserva_vacante_id",
+        "dataType": "INT",
+        "options": 0
+      },
+      "be2ba2bfae130b33972ded86e": {
+        "id": "be2ba2bfae130b33972ded86e",
+        "tableId": "d17b36741cb13b88e169e4e14",
+        "name": "usuario_registra_id",
+        "dataType": "INT",
+        "options": 8
+      },
+      "039ea13150d6273167514219e": {
+        "id": "039ea13150d6273167514219e",
+        "tableId": "d17b36741cb13b88e169e4e14",
+        "name": "tipo_registro",
+        "dataType": "VARCHAR(20)",
+        "options": 8
+      },
+      "ba77fc626fc7c6913e0a287ba": {
+        "id": "ba77fc626fc7c6913e0a287ba",
+        "tableId": "d17b36741cb13b88e169e4e14",
+        "name": "motivo_rectificacion",
+        "dataType": "VARCHAR(255)",
+        "options": 0
+      },
+      "fb2b50a41e59d5c9f76a43840": {
+        "id": "fb2b50a41e59d5c9f76a43840",
+        "tableId": "d17b36741cb13b88e169e4e14",
+        "name": "numero_matricula_curso",
+        "dataType": "INT",
+        "options": 8
+      },
+      "8946d5f6bbc4c6d3e496fd16d": {
+        "id": "8946d5f6bbc4c6d3e496fd16d",
+        "tableId": "d17b36741cb13b88e169e4e14",
+        "name": "estado",
+        "dataType": "VARCHAR(20)",
+        "options": 8
+      },
+      "389d2f262c38a0cd302d1f584": {
+        "id": "389d2f262c38a0cd302d1f584",
+        "tableId": "d17b36741cb13b88e169e4e14",
+        "name": "nota_final",
+        "dataType": "DECIMAL(4,2)",
+        "options": 0
+      },
+      "8cd03efe2e80fe840a8caab7f": {
+        "id": "8cd03efe2e80fe840a8caab7f",
+        "tableId": "d17b36741cb13b88e169e4e14",
+        "name": "fecha_matricula",
+        "dataType": "DATETIME",
+        "options": 8
+      }
+    },
+    "relationshipEntities": {
+      "c9bbc88f3f193968b7b806d84": {
+        "id": "c9bbc88f3f193968b7b806d84",
+        "relationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "ac45a1f124975590954070453",
+          "columnIds": [
+            "78e90bdb9b8c1c328c15cc09c"
+          ]
+        },
+        "end": {
+          "tableId": "8a677b9048dce87341bd935a8",
+          "columnIds": [
+            "dc56fc4c2c39be47c27f5fa61"
+          ]
+        }
+      },
+      "0073aef10505de00637ef1825": {
+        "id": "0073aef10505de00637ef1825",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "0180e0dab1e5c73ad8e794c21",
+          "columnIds": [
+            "79721f51e344706695b64dbc5"
+          ]
+        },
+        "end": {
+          "tableId": "8a677b9048dce87341bd935a8",
+          "columnIds": [
+            "19a84311078c90b314f72b72a"
+          ]
+        }
+      },
+      "826d06cf5d11bd8e9d4a5a4e7": {
+        "id": "826d06cf5d11bd8e9d4a5a4e7",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "9577416056618a6b9d844144f",
+          "columnIds": [
+            "6f40d91df3355e02b8290453a"
+          ]
+        },
+        "end": {
+          "tableId": "93a21260bfed1aaa0b9961448",
+          "columnIds": [
+            "6698d826f9cd2085859ca2b08"
+          ]
+        }
+      },
+      "0cb1016ec472bedfc3b193fdc": {
+        "id": "0cb1016ec472bedfc3b193fdc",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "8a677b9048dce87341bd935a8",
+          "columnIds": [
+            "86d21087ce017650d6b79373a"
+          ]
+        },
+        "end": {
+          "tableId": "93a21260bfed1aaa0b9961448",
+          "columnIds": [
+            "8807a53c95de51591741a71af"
+          ]
+        }
+      },
+      "9da9cf97766af1920aa5381e3": {
+        "id": "9da9cf97766af1920aa5381e3",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "8a677b9048dce87341bd935a8",
+          "columnIds": [
+            "86d21087ce017650d6b79373a"
+          ]
+        },
+        "end": {
+          "tableId": "8c1873ed3ff0b6e39b664d766",
+          "columnIds": [
+            "508fa622669cde1ffcd74477e"
+          ]
+        }
+      },
+      "ff5a5feba2cb0ec547b9f2f71": {
+        "id": "ff5a5feba2cb0ec547b9f2f71",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "9577416056618a6b9d844144f",
+          "columnIds": [
+            "6f40d91df3355e02b8290453a"
+          ]
+        },
+        "end": {
+          "tableId": "8c1873ed3ff0b6e39b664d766",
+          "columnIds": [
+            "a191d4fecd7190e8412471429"
+          ]
+        }
+      },
+      "30e72a10570adda48e07d4b1b": {
+        "id": "30e72a10570adda48e07d4b1b",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "8a677b9048dce87341bd935a8",
+          "columnIds": [
+            "86d21087ce017650d6b79373a"
+          ]
+        },
+        "end": {
+          "tableId": "d17b36741cb13b88e169e4e14",
+          "columnIds": [
+            "239dc9125f2967794de889dea"
+          ]
+        }
+      },
+      "739e252e63dcc6ac1643515be": {
+        "id": "739e252e63dcc6ac1643515be",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "9577416056618a6b9d844144f",
+          "columnIds": [
+            "6f40d91df3355e02b8290453a"
+          ]
+        },
+        "end": {
+          "tableId": "d17b36741cb13b88e169e4e14",
+          "columnIds": [
+            "d540dd2dc7189e88ee29a56f0"
+          ]
+        }
+      },
+      "8e22680ccaec491f70e701e55": {
+        "id": "8e22680ccaec491f70e701e55",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "8c1873ed3ff0b6e39b664d766",
+          "columnIds": [
+            "026d44e4d774e535153dc470c"
+          ]
+        },
+        "end": {
+          "tableId": "d17b36741cb13b88e169e4e14",
+          "columnIds": [
+            "498c3cc3c68331247415b5bf1"
+          ]
+        }
+      },
+      "d89ccccdbbc09b5f08fd66f5b": {
+        "id": "d89ccccdbbc09b5f08fd66f5b",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "ac45a1f124975590954070453",
+          "columnIds": [
+            "78e90bdb9b8c1c328c15cc09c"
+          ]
+        },
+        "end": {
+          "tableId": "d17b36741cb13b88e169e4e14",
+          "columnIds": [
+            "be2ba2bfae130b33972ded86e"
+          ]
+        }
+      }
+    },
+    "indexEntities": {},
+    "indexColumnEntities": {},
+    "tableGroupEntities": {}
+  }
+}

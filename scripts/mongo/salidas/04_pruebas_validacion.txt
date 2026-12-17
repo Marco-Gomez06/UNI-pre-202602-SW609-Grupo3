@@ -1,0 +1,191 @@
+﻿@@V-01
+MongoServerError: Plan executor error during update :: caused by :: Document failed validation (código 121)
+{
+  operatorName: '$and',
+  clausesNotSatisfied: [
+    {
+      index: 0,
+      title: 'Documento de sesiones de tutoría',
+      details: {
+        operatorName: '$jsonSchema',
+        title: 'Documento de sesiones de tutoría',
+        schemaRulesNotSatisfied: [
+          {
+            operatorName: 'properties',
+            propertiesNotSatisfied: [
+              {
+                propertyName: 'sesiones',
+                details: [
+                  {
+                    operatorName: 'items',
+                    reason: 'At least one item did not match the sub-schema',
+                    itemIndex: 1,
+                    details: [
+                      {
+                        operatorName: 'properties',
+                        propertiesNotSatisfied: [
+                          {
+                            propertyName: 'duracion_minutos',
+                            details: [
+                              {
+                                operatorName: 'minimum',
+                                specifiedAs: {
+                                  minimum: 15
+                                },
+                                reason: 'comparison failed',
+                                consideredValue: 10
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
+@@V-02
+MongoServerError: Plan executor error during update :: caused by :: Document failed validation (código 121)
+{
+  operatorName: '$jsonSchema',
+  title: 'Documento de seguimiento de riesgo académico',
+  schemaRulesNotSatisfied: [
+    {
+      operatorName: 'properties',
+      propertiesNotSatisfied: [
+        {
+          propertyName: 'indicador',
+          details: [
+            {
+              operatorName: 'properties',
+              propertiesNotSatisfied: [
+                {
+                  propertyName: 'nivel_riesgo',
+                  details: [
+                    {
+                      operatorName: 'enum',
+                      specifiedAs: {
+                        enum: [
+                          'BAJO',
+                          'MEDIO',
+                          'ALTO'
+                        ]
+                      },
+                      reason: 'value was not found in enum',
+                      consideredValue: 'CRITICO'
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+@@V-03
+MongoServerError: Plan executor error during update :: caused by :: Document failed validation (código 121)
+{
+  operatorName: '$and',
+  clausesNotSatisfied: [
+    {
+      index: 1,
+      details: {
+        operatorName: '$expr',
+        specifiedAs: {
+          '$expr': {
+            '$eq': [
+              '$total_sesiones',
+              {
+                '$size': '$sesiones'
+              }
+            ]
+          }
+        },
+        reason: 'expression did not match',
+        expressionResult: false
+      }
+    }
+  ]
+}
+@@V-04
+MongoServerError: Plan executor error during update :: caused by :: Document failed validation (código 121)
+{
+  operatorName: '$jsonSchema',
+  title: 'Documento de seguimiento de riesgo académico',
+  schemaRulesNotSatisfied: [
+    {
+      operatorName: 'properties',
+      propertiesNotSatisfied: [
+        {
+          propertyName: 'historial_asistencia_reciente',
+          details: [
+            {
+              operatorName: 'maxItems',
+              specifiedAs: {
+                maxItems: 10
+              },
+              reason: 'array did not match specified length',
+              consideredValue: [
+                {
+                  fecha_sesion: ISODate('2026-10-01T00:00:00.000Z'),
+                  estado: 'PRESENTE'
+                },
+                {
+                  fecha_sesion: ISODate('2026-10-02T00:00:00.000Z'),
+                  estado: 'PRESENTE'
+                },
+                {
+                  fecha_sesion: ISODate('2026-10-03T00:00:00.000Z'),
+                  estado: 'PRESENTE'
+                },
+                {
+                  fecha_sesion: ISODate('2026-10-04T00:00:00.000Z'),
+                  estado: 'PRESENTE'
+                },
+                {
+                  fecha_sesion: ISODate('2026-10-05T00:00:00.000Z'),
+                  estado: 'PRESENTE'
+                },
+                {
+                  fecha_sesion: ISODate('2026-10-06T00:00:00.000Z'),
+                  estado: 'PRESENTE'
+                },
+                {
+                  fecha_sesion: ISODate('2026-10-07T00:00:00.000Z'),
+                  estado: 'PRESENTE'
+                },
+                {
+                  fecha_sesion: ISODate('2026-10-08T00:00:00.000Z'),
+                  estado: 'PRESENTE'
+                },
+                {
+                  fecha_sesion: ISODate('2026-10-09T00:00:00.000Z'),
+                  estado: 'PRESENTE'
+                },
+                {
+                  fecha_sesion: ISODate('2026-10-10T00:00:00.000Z'),
+                  estado: 'PRESENTE'
+                },
+                {
+                  fecha_sesion: ISODate('2026-10-11T00:00:00.000Z'),
+                  estado: 'PRESENTE'
+                }
+              ],
+              numberOfItems: 11
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+@@V-05
+{ sesiones: [ { duracion_minutos: 60 } ], total_sesiones: 1 }

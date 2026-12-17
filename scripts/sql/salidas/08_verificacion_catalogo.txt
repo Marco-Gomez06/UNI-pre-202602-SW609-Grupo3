@@ -1,0 +1,135 @@
+﻿Changed database context to 'RutaAcademica'.
+@@INSTANCIA
+instancia|base_de_datos|version|edicion|fecha_verificacion
+---------|-------------|-------|-------|------------------
+Marco\SQLEXPRESS|RutaAcademica|17.0.1000.7|Express Edition (64-bit)|17/12/2026 08:47:54
+@@RESUMEN
+origen|tipo|cantidad
+------|----|--------
+01_ddl.sql|CHECK_CONSTRAINT|32
+01_ddl.sql|DEFAULT_CONSTRAINT|1
+01_ddl.sql|FOREIGN_KEY_CONSTRAINT|42
+01_ddl.sql|INDEX|1
+01_ddl.sql|INDEX (FILTERED)|1
+01_ddl.sql|PRIMARY_KEY_CONSTRAINT|27
+01_ddl.sql|UNIQUE_CONSTRAINT|20
+01_ddl.sql|USER_TABLE|27
+03_objetos.sql|SQL_SCALAR_FUNCTION|2
+03_objetos.sql|SQL_STORED_PROCEDURE|12
+03_objetos.sql|SQL_TRIGGER|6
+03_objetos.sql|VIEW|1
+06_planes_ejecucion.sql|INDEX|5
+06_planes_ejecucion.sql|INDEX (FILTERED)|1
+@@TABLAS
+tabla|columnas|pk|fk|uq|ck|filas
+-----|--------|--|--|--|--|-----
+alerta_riesgo|6|PK_alerta_riesgo|2|0|2|6
+ampliacion_vacantes|10|PK_ampliacion_vacantes|3|0|1|3
+asignacion_tutor|6|PK_asignacion_tutor|3|1|1|5
+asistencia|5|PK_asistencia|2|1|1|240071
+auditoria|7|PK_auditoria|1|0|1|7
+aula|7|PK_aula|1|1|1|4
+calificacion|6|PK_calificacion|2|1|1|31
+ciclo_academico|9|PK_ciclo_academico|0|1|1|3
+curso|8|PK_curso|0|1|1|10
+demanda_insatisfecha|5|PK_demanda_insatisfecha|2|0|1|20014
+docente|8|PK_docente|2|2|2|45
+estudiante|9|PK_estudiante|2|2|2|6015
+evaluacion|5|PK_evaluacion|1|1|1|14
+facultad|3|PK_facultad|0|1|0|3
+horario_seccion|6|PK_horario_seccion|1|0|3|612
+indicador_riesgo|6|PK_indicador_riesgo|1|1|2|13
+matricula|11|PK_matricula|4|2|4|90049
+parametro_sistema|6|PK_parametro_sistema|1|1|0|3
+plan_curso|4|PK_plan_curso|2|0|0|10
+plan_estudio|6|PK_plan_estudio|1|0|1|3
+prerrequisito|2|PK_prerrequisito|2|0|1|6
+reserva_vacante|6|PK_reserva_vacante|2|0|2|14
+seccion|9|PK_seccion|4|1|2|314
+sesion_clase|4|PK_sesion_clase|1|1|0|822
+sesion_tutoria|6|PK_sesion_tutoria|1|0|0|3
+turno_matricula|8|PK_turno_matricula|1|1|0|5
+usuario|5|PK_usuario|0|1|1|6062
+total_tablas|total_columnas|total_pk|total_fk|total_uq|total_ck
+------------|--------------|--------|--------|--------|--------
+27|173|27|42|20|32
+@@FK
+fk|tabla|columnas|referencia|columnas_referencia
+--|-----|--------|----------|-------------------
+FK_alerta_riesgo_docente|alerta_riesgo|docente_id|docente|docente_id
+FK_alerta_riesgo_matricula|alerta_riesgo|matricula_id|matricula|matricula_id
+FK_ampliacion_vacantes_aprueba|ampliacion_vacantes|usuario_aprueba_id|usuario|usuario_id
+FK_ampliacion_vacantes_seccion|ampliacion_vacantes|seccion_id|seccion|seccion_id
+FK_ampliacion_vacantes_solicita|ampliacion_vacantes|usuario_solicita_id|usuario|usuario_id
+FK_asignacion_tutor_ciclo|asignacion_tutor|ciclo_academico_id|ciclo_academico|ciclo_academico_id
+FK_asignacion_tutor_docente|asignacion_tutor|docente_id|docente|docente_id
+FK_asignacion_tutor_estudiante|asignacion_tutor|estudiante_id|estudiante|estudiante_id
+FK_asistencia_matricula|asistencia|matricula_id, seccion_id|matricula|matricula_id, seccion_id
+FK_asistencia_sesion_clase|asistencia|sesion_clase_id, seccion_id|sesion_clase|sesion_clase_id, seccion_id
+FK_auditoria_usuario|auditoria|usuario_id|usuario|usuario_id
+FK_aula_facultad|aula|facultad_id|facultad|facultad_id
+FK_calificacion_evaluacion|calificacion|evaluacion_id, seccion_id|evaluacion|evaluacion_id, seccion_id
+FK_calificacion_matricula|calificacion|matricula_id, seccion_id|matricula|matricula_id, seccion_id
+FK_demanda_insatisfecha_estudiante|demanda_insatisfecha|estudiante_id|estudiante|estudiante_id
+FK_demanda_insatisfecha_seccion|demanda_insatisfecha|seccion_id|seccion|seccion_id
+FK_docente_facultad|docente|facultad_id|facultad|facultad_id
+FK_docente_usuario|docente|usuario_id|usuario|usuario_id
+FK_estudiante_plan_estudio|estudiante|plan_estudio_id|plan_estudio|plan_estudio_id
+FK_estudiante_usuario|estudiante|usuario_id|usuario|usuario_id
+FK_evaluacion_seccion|evaluacion|seccion_id|seccion|seccion_id
+FK_horario_seccion_seccion|horario_seccion|seccion_id|seccion|seccion_id
+FK_indicador_riesgo_matricula|indicador_riesgo|matricula_id|matricula|matricula_id
+FK_matricula_estudiante|matricula|estudiante_id|estudiante|estudiante_id
+FK_matricula_reserva_vacante|matricula|reserva_vacante_id|reserva_vacante|reserva_vacante_id
+FK_matricula_seccion|matricula|seccion_id|seccion|seccion_id
+FK_matricula_usuario_registra|matricula|usuario_registra_id|usuario|usuario_id
+FK_parametro_sistema_usuario|parametro_sistema|usuario_modifica_id|usuario|usuario_id
+FK_plan_curso_curso|plan_curso|curso_id|curso|curso_id
+FK_plan_curso_plan_estudio|plan_curso|plan_estudio_id|plan_estudio|plan_estudio_id
+FK_plan_estudio_facultad|plan_estudio|facultad_id|facultad|facultad_id
+FK_prerrequisito_curso|prerrequisito|curso_id|curso|curso_id
+FK_prerrequisito_curso_req|prerrequisito|curso_requisito_id|curso|curso_id
+FK_reserva_vacante_estudiante|reserva_vacante|estudiante_id|estudiante|estudiante_id
+FK_reserva_vacante_seccion|reserva_vacante|seccion_id|seccion|seccion_id
+FK_seccion_aula|seccion|aula_id|aula|aula_id
+FK_seccion_ciclo_academico|seccion|ciclo_academico_id|ciclo_academico|ciclo_academico_id
+FK_seccion_curso|seccion|curso_id|curso|curso_id
+FK_seccion_docente|seccion|docente_id|docente|docente_id
+FK_sesion_clase_seccion|sesion_clase|seccion_id|seccion|seccion_id
+FK_sesion_tutoria_asignacion|sesion_tutoria|asignacion_tutor_id|asignacion_tutor|asignacion_tutor_id
+FK_turno_matricula_ciclo|turno_matricula|ciclo_academico_id|ciclo_academico|ciclo_academico_id
+@@INDICES
+tabla|indice|tipo|unico|filtro|origen
+-----|------|----|-----|------|------
+asistencia|IX_asistencia_matricula|NONCLUSTERED|0||06_planes_ejecucion.sql
+demanda_insatisfecha|NCCI_demanda_insatisfecha|NONCLUSTERED COLUMNSTORE|0||06_planes_ejecucion.sql
+horario_seccion|IX_horario_seccion_seccion|NONCLUSTERED|0||06_planes_ejecucion.sql
+matricula|IX_matricula_repitentes|NONCLUSTERED|0|([numero_matricula_curso]>=(2))|06_planes_ejecucion.sql
+matricula|IX_matricula_seccion|NONCLUSTERED|0||06_planes_ejecucion.sql
+matricula|UX_matricula_reserva_vacante_id|NONCLUSTERED|1|([reserva_vacante_id] IS NOT NULL)|01_ddl.sql
+seccion|IX_seccion_docente_ciclo|NONCLUSTERED|0||06_planes_ejecucion.sql
+seccion|IX_seccion_vacantes_disponibles|NONCLUSTERED|0||01_ddl.sql
+@@PROGRAMABLES
+objeto|tipo|tabla|creado|origen
+------|----|-----|------|------
+fn_creditos_matriculados|SQL_SCALAR_FUNCTION||17/12/2026 08:47:30|03_objetos.sql
+fn_promedio_ponderado|SQL_SCALAR_FUNCTION||17/12/2026 08:47:30|03_objetos.sql
+sp_aprobar_ampliacion|SQL_STORED_PROCEDURE||17/12/2026 08:47:30|03_objetos.sql
+sp_confirmar_matricula|SQL_STORED_PROCEDURE||17/12/2026 08:47:30|03_objetos.sql
+sp_generar_alertas_riesgo|SQL_STORED_PROCEDURE||17/12/2026 08:47:30|03_objetos.sql
+sp_liberar_reservas_vencidas|SQL_STORED_PROCEDURE||17/12/2026 08:47:30|03_objetos.sql
+sp_reporte_carga_docente|SQL_STORED_PROCEDURE||17/12/2026 08:47:30|03_objetos.sql
+sp_reporte_cursos_cuello_botella|SQL_STORED_PROCEDURE||17/12/2026 08:47:30|03_objetos.sql
+sp_reporte_cursos_repitencia|SQL_STORED_PROCEDURE||17/12/2026 08:47:30|03_objetos.sql
+sp_reporte_malla_prerrequisitos|SQL_STORED_PROCEDURE||17/12/2026 08:47:30|03_objetos.sql
+sp_reporte_secciones_criticas|SQL_STORED_PROCEDURE||17/12/2026 08:47:30|03_objetos.sql
+sp_reporte_secciones_riesgo|SQL_STORED_PROCEDURE||17/12/2026 08:47:30|03_objetos.sql
+sp_reservar_vacante|SQL_STORED_PROCEDURE||17/12/2026 08:47:30|03_objetos.sql
+sp_validar_prerrequisitos|SQL_STORED_PROCEDURE||17/12/2026 08:47:30|03_objetos.sql
+trg_ampliacion_historico|SQL_TRIGGER|ampliacion_vacantes|17/12/2026 08:47:30|03_objetos.sql
+trg_asistencia_recalcular_riesgo|SQL_TRIGGER|asistencia|17/12/2026 08:47:30|03_objetos.sql
+trg_calificacion_recalcular_riesgo|SQL_TRIGGER|calificacion|17/12/2026 08:47:30|03_objetos.sql
+trg_matricula_historico|SQL_TRIGGER|matricula|17/12/2026 08:47:30|03_objetos.sql
+trg_prerrequisito_control|SQL_TRIGGER|prerrequisito|17/12/2026 08:47:30|03_objetos.sql
+trg_seccion_control_capacidad|SQL_TRIGGER|seccion|17/12/2026 08:47:30|03_objetos.sql
+vw_indicador_calculado|VIEW||17/12/2026 08:47:30|03_objetos.sql

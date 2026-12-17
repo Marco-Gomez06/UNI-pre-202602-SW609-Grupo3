@@ -1,0 +1,8 @@
+﻿-- Script: 03_objetos.sql
+-- Instancia: .\SQLEXPRESS
+-- Inicio: 17/12/2026 08:47:29  Fin: 17/12/2026 08:47:30
+-- Código de salida de sqlcmd: 0 (0 = sin errores)
+
+Changed database context to 'RutaAcademica'.
+
+(12 rows affected)

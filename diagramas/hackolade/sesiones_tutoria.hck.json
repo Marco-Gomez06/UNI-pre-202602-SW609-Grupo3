@@ -1,0 +1,592 @@
+{
+  "modelName": "RutaAcademica — sesiones_tutoria",
+  "collections": [
+    {
+      "collectionName": "sesiones_tutoria",
+      "type": "object",
+      "properties": [
+        {
+          "name": "asignacion_tutor_id",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "int32",
+          "GUID": "a77a5a26-57bb-4e72-a628-b9c978557f5b",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "required": true,
+          "description": "ID de la asignación de tutor en SQL Server.",
+          "minimum": 1
+        },
+        {
+          "name": "ciclo_academico",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "document",
+          "GUID": "660d56c3-c947-44ee-bd3c-3c4369aa5641",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "required": true,
+          "properties": [
+            {
+              "name": "ciclo_academico_id",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "int32",
+              "GUID": "6a858e1b-9f4a-44fb-9547-5a859fc6e11d",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true
+            },
+            {
+              "name": "periodo",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "b992d1ac-5a74-4920-9d36-7d8d9436381b",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true,
+              "pattern": "^[0-9]{4}-[12]$"
+            },
+            {
+              "name": "fecha_inicio",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "date",
+              "GUID": "fe20dc25-1b9d-446f-b1ea-99e4fb7b4a73",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true
+            },
+            {
+              "name": "fecha_fin",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "date",
+              "GUID": "0ad1324a-f16e-442f-9058-00cc8c2173d8",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "tutor",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "document",
+          "GUID": "4a077658-660f-43f7-b455-38f493d3b84a",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "required": true,
+          "properties": [
+            {
+              "name": "docente_id",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "int32",
+              "GUID": "7a5ba1ee-0503-4cfe-9114-2849df8f5bc7",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true
+            },
+            {
+              "name": "codigo",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "a3151409-462e-4e9e-80da-60c21b8abe1f",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true
+            },
+            {
+              "name": "nombres",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "45f6e96a-296a-4aae-9c75-6efed628efe6",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true
+            },
+            {
+              "name": "apellidos",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "d891a0f2-6f70-4a79-9052-70337ed5d502",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true
+            },
+            {
+              "name": "correo_institucional",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "de749371-e7b8-4a30-b567-a9d396c1d2a1",
+              "error": {
+                "name": false,
+                "code": false
+              }
+            }
+          ]
+        },
+        {
+          "name": "estudiante",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "document",
+          "GUID": "acb17e3a-db8c-485b-aabf-6c68c9c215d7",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "required": true,
+          "properties": [
+            {
+              "name": "estudiante_id",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "int32",
+              "GUID": "c9ed5d01-b7dd-4c79-95f0-48d38ac72fa6",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true
+            },
+            {
+              "name": "codigo",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "98b8d5b3-eb4b-4b7b-9b73-542735d574e2",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true
+            },
+            {
+              "name": "nombres",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "5ffec1b9-bc03-46f2-a9ff-75c0b5a99643",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true
+            },
+            {
+              "name": "apellidos",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "1beed61b-aeb7-43f2-97f4-91245056df68",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true
+            },
+            {
+              "name": "correo_institucional",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "55adfb63-3818-476a-a0e5-733e04e2b3e4",
+              "error": {
+                "name": false,
+                "code": false
+              }
+            },
+            {
+              "name": "plan_estudio",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "4ade09c5-45dd-455a-8727-a9688d8cd6e4",
+              "error": {
+                "name": false,
+                "code": false
+              }
+            },
+            {
+              "name": "ciclo_actual",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "int32",
+              "GUID": "2af438cc-6f28-4de1-8a3e-9814332b4e75",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true,
+              "minimum": 1
+            },
+            {
+              "name": "estado_academico",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "5ac513bb-ffed-43eb-bdac-e13b3ac26ff7",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true,
+              "enum": [
+                "REGULAR",
+                "REPITENCIA_2",
+                "REPITENCIA_3",
+                "SEPARADO"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "fecha_asignacion",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "date",
+          "GUID": "f4789cbd-8d9f-433c-93d2-c187f80858e3",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "required": true
+        },
+        {
+          "name": "estado_asignacion",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "string",
+          "GUID": "49b957d9-a915-48ba-afaa-c30e2fd0073d",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "required": true,
+          "enum": [
+            "VIGENTE",
+            "FINALIZADA"
+          ]
+        },
+        {
+          "name": "sesiones",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "array",
+          "GUID": "426e69d3-9b69-4ad7-827b-78f4d6524454",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "required": true,
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "document",
+              "GUID": "85af9e9e-1896-4960-94eb-f30da25a890d",
+              "properties": [
+                {
+                  "name": "sesion_tutoria_id",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "numeric",
+                  "mode": "int32",
+                  "GUID": "a3ea346e-ef40-43b8-bdfe-320984931f64",
+                  "error": {
+                    "name": false,
+                    "code": false
+                  }
+                },
+                {
+                  "name": "fecha",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "date",
+                  "GUID": "5c25382a-0e45-445f-8f9a-90f9e03a9bc6",
+                  "error": {
+                    "name": false,
+                    "code": false
+                  },
+                  "required": true
+                },
+                {
+                  "name": "duracion_minutos",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "numeric",
+                  "mode": "int32",
+                  "GUID": "9d35fb7a-6d7c-450f-b52c-699902c2c2a0",
+                  "error": {
+                    "name": false,
+                    "code": false
+                  },
+                  "required": true,
+                  "minimum": 15
+                },
+                {
+                  "name": "temas_tratados",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "string",
+                  "GUID": "0e6dc154-c557-49a9-ae24-93898f8d611c",
+                  "error": {
+                    "name": false,
+                    "code": false
+                  },
+                  "required": true,
+                  "minLength": 1
+                },
+                {
+                  "name": "compromisos",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "string",
+                  "GUID": "f9a11b52-8b11-4fef-86ae-a084050e8d7a",
+                  "error": {
+                    "name": false,
+                    "code": false
+                  },
+                  "nullable": true
+                }
+              ],
+              "arrayItem": true
+            }
+          ]
+        },
+        {
+          "name": "total_sesiones",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "int32",
+          "GUID": "05efe8d4-15df-4f1a-8175-bc0b3a037248",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "required": true,
+          "minimum": 0
+        },
+        {
+          "name": "fecha_ultima_sesion",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "date",
+          "GUID": "5591f22a-1655-4625-a142-1237bc5a661c",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "nullable": true
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "properties": [],
+        "GUID": "699e0bfc-be48-4350-980c-107b015bba86"
+      },
+      "isActivated": true,
+      "additionalProperties": false,
+      "validationLevel": "Strict",
+      "validationAction": "Error",
+      "storageEngineName": "WiredTiger",
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "29260aba-caf9-495a-9362-cea3b823324f",
+      "bucketId": "9af6d5c8-abea-4e27-9fd9-543662739833",
+      "description": "Documento de sesiones de tutoría"
+    }
+  ],
+  "buckets": [
+    {
+      "name": "ruta_academica",
+      "type": "bucket",
+      "collectionIds": [
+        "29260aba-caf9-495a-9362-cea3b823324f"
+      ],
+      "backgroundColor": {
+        "r": 129,
+        "g": 212,
+        "b": 250,
+        "a": 1
+      },
+      "show": true,
+      "isActivated": true,
+      "GUID": "9af6d5c8-abea-4e27-9fd9-543662739833"
+    }
+  ],
+  "views": [],
+  "relationships": [],
+  "users": [],
+  "diagramViews": [],
+  "idToNameHashTable": {
+    "9af6d5c8-abea-4e27-9fd9-543662739833": "ruta_academica",
+    "29260aba-caf9-495a-9362-cea3b823324f": "sesiones_tutoria",
+    "a77a5a26-57bb-4e72-a628-b9c978557f5b": "asignacion_tutor_id",
+    "660d56c3-c947-44ee-bd3c-3c4369aa5641": "ciclo_academico",
+    "6a858e1b-9f4a-44fb-9547-5a859fc6e11d": "ciclo_academico_id",
+    "b992d1ac-5a74-4920-9d36-7d8d9436381b": "periodo",
+    "fe20dc25-1b9d-446f-b1ea-99e4fb7b4a73": "fecha_inicio",
+    "0ad1324a-f16e-442f-9058-00cc8c2173d8": "fecha_fin",
+    "4a077658-660f-43f7-b455-38f493d3b84a": "tutor",
+    "7a5ba1ee-0503-4cfe-9114-2849df8f5bc7": "docente_id",
+    "a3151409-462e-4e9e-80da-60c21b8abe1f": "codigo",
+    "45f6e96a-296a-4aae-9c75-6efed628efe6": "nombres",
+    "d891a0f2-6f70-4a79-9052-70337ed5d502": "apellidos",
+    "de749371-e7b8-4a30-b567-a9d396c1d2a1": "correo_institucional",
+    "acb17e3a-db8c-485b-aabf-6c68c9c215d7": "estudiante",
+    "c9ed5d01-b7dd-4c79-95f0-48d38ac72fa6": "estudiante_id",
+    "98b8d5b3-eb4b-4b7b-9b73-542735d574e2": "codigo",
+    "5ffec1b9-bc03-46f2-a9ff-75c0b5a99643": "nombres",
+    "1beed61b-aeb7-43f2-97f4-91245056df68": "apellidos",
+    "55adfb63-3818-476a-a0e5-733e04e2b3e4": "correo_institucional",
+    "4ade09c5-45dd-455a-8727-a9688d8cd6e4": "plan_estudio",
+    "2af438cc-6f28-4de1-8a3e-9814332b4e75": "ciclo_actual",
+    "5ac513bb-ffed-43eb-bdac-e13b3ac26ff7": "estado_academico",
+    "f4789cbd-8d9f-433c-93d2-c187f80858e3": "fecha_asignacion",
+    "49b957d9-a915-48ba-afaa-c30e2fd0073d": "estado_asignacion",
+    "426e69d3-9b69-4ad7-827b-78f4d6524454": "sesiones",
+    "85af9e9e-1896-4960-94eb-f30da25a890d": "",
+    "a3ea346e-ef40-43b8-bdfe-320984931f64": "sesion_tutoria_id",
+    "5c25382a-0e45-445f-8f9a-90f9e03a9bc6": "fecha",
+    "9d35fb7a-6d7c-450f-b52c-699902c2c2a0": "duracion_minutos",
+    "0e6dc154-c557-49a9-ae24-93898f8d611c": "temas_tratados",
+    "f9a11b52-8b11-4fef-86ae-a084050e8d7a": "compromisos",
+    "05efe8d4-15df-4f1a-8175-bc0b3a037248": "total_sesiones",
+    "5591f22a-1655-4625-a142-1237bc5a661c": "fecha_ultima_sesion"
+  },
+  "definitions": {
+    "type": "definitions",
+    "properties": [],
+    "GUID": "b1e19a9b-3d89-4425-ba4e-4c1df604e85e"
+  },
+  "polyglotDefinitions": {
+    "type": "polyglotDefinitions",
+    "properties": [],
+    "GUID": "62049932-f80f-41f0-b4ac-6ac885b26dc1"
+  },
+  "externalDefinitions": {
+    "type": "externalDefinitions",
+    "properties": [],
+    "GUID": "cfa12273-972f-40ca-b8f2-3e17d7095fba"
+  },
+  "sources": [],
+  "decorativeSymbols": [],
+  "businessGlossaries": [],
+  "businessGlossaryTerms": [],
+  "dbVersion": "v8.x",
+  "dbVendor": "MongoDB",
+  "appTarget": "MONGODB",
+  "creationTS": "2026-12-17T04:09:57.330Z",
+  "GUID": "70a6605f-c40d-4ff6-b49a-06f574ee7308",
+  "isLineageEnabled": false,
+  "lastModifTS": "2026-12-17T04:10:45.749Z",
+  "persistenceSchemaVersion": "9",
+  "isCreatedByPlugin": true,
+  "pluginInformation": {
+    "pluginEngineVersion": "1.0.0"
+  },
+  "applicationInformation": {
+    "version": "9.0.4"
+  },
+  "hackoladeMeta": {},
+  "settings": {
+    "centralPane": {
+      "dbLevel": {
+        "erd": [
+          {
+            "GUID": "29260aba-caf9-495a-9362-cea3b823324f",
+            "x": 1104,
+            "y": 1104,
+            "width": 300,
+            "height": 612,
+            "color": {}
+          }
+        ],
+        "erdDefinitions": {
+          "erd": [],
+          "rootPath": [],
+          "entities": [],
+          "decorativeSymbols": []
+        },
+        "buckets": [
+          {
+            "x": 1040,
+            "y": 1040,
+            "GUID": "9af6d5c8-abea-4e27-9fd9-543662739833"
+          }
+        ],
+        "collapsedNodes": [],
+        "activeRelationship": "",
+        "activeRelationshipFields": {
+          "childField": [],
+          "parentField": []
+        },
+        "selectedCollections": [],
+        "displayColorPicker": false,
+        "graphView": {
+          "erd": [],
+          "buckets": [],
+          "decorativeSymbols": [],
+          "forceLayout": true,
+          "defaultLinkLength": 300
+        },
+        "diagramViews": [],
+        "decorativeSymbols": [],
+        "nestedCollectionsLayout": "horizontal",
+        "options": [
+          {
+            "autoWidth": true,
+            "autoHeight": true,
+            "GUID": "29260aba-caf9-495a-9362-cea3b823324f"
+          }
+        ],
+        "relationshipUpdateDisabled": false
+      },
+      "collectionLevel": {},
+      "changed": false
+    },
+    "dtDiagram": {
+      "collapsedNodes": [],
+      "shouldDistributeCollections": false
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "bsonType": "object",
+  "title": "Documento de seguimiento de riesgo académico",
+  "required": [
+    "matricula_id",
+    "estudiante",
+    "seccion",
+    "ciclo",
+    "indicador",
+    "alertas",
+    "historial_asistencia_reciente",
+    "numero_matricula_curso",
+    "fecha_actualizacion"
+  ],
+  "properties": {
+    "matricula_id": {
+      "bsonType": "int",
+      "minimum": 1
+    },
+    "estudiante": {
+      "bsonType": "object",
+      "required": [
+        "estudiante_id",
+        "codigo",
+        "nombres",
+        "apellidos"
+      ],
+      "properties": {
+        "estudiante_id": {
+          "bsonType": "int"
+        },
+        "codigo": {
+          "bsonType": "string"
+        },
+        "nombres": {
+          "bsonType": "string"
+        },
+        "apellidos": {
+          "bsonType": "string"
+        }
+      }
+    },
+    "seccion": {
+      "bsonType": "object",
+      "required": [
+        "seccion_id",
+        "curso_codigo",
+        "curso_nombre",
+        "codigo_seccion"
+      ],
+      "properties": {
+        "seccion_id": {
+          "bsonType": "int"
+        },
+        "curso_codigo": {
+          "bsonType": "string"
+        },
+        "curso_nombre": {
+          "bsonType": "string"
+        },
+        "codigo_seccion": {
+          "bsonType": "string"
+        },
+        "docente_nombres": {
+          "bsonType": "string"
+        },
+        "docente_apellidos": {
+          "bsonType": "string"
+        }
+      }
+    },
+    "ciclo": {
+      "bsonType": "object",
+      "required": [
+        "ciclo_academico_id",
+        "periodo"
+      ],
+      "properties": {
+        "ciclo_academico_id": {
+          "bsonType": "int"
+        },
+        "periodo": {
+          "bsonType": "string",
+          "pattern": "^[0-9]{4}-[12]$"
+        }
+      }
+    },
+    "indicador": {
+      "bsonType": "object",
+      "required": [
+        "nivel_riesgo",
+        "fecha_calculo"
+      ],
+      "properties": {
+        "nota_promedio_parcial": {
+          "bsonType": [
+            "decimal",
+            "null"
+          ]
+        },
+        "porcentaje_asistencia": {
+          "bsonType": [
+            "decimal",
+            "null"
+          ]
+        },
+        "nivel_riesgo": {
+          "bsonType": "string",
+          "enum": [
+            "BAJO",
+            "MEDIO",
+            "ALTO"
+          ]
+        },
+        "fecha_calculo": {
+          "bsonType": "date"
+        }
+      }
+    },
+    "alertas": {
+      "bsonType": "array",
+      "items": {
+        "bsonType": "object",
+        "required": [
+          "motivo",
+          "estado",
+          "fecha_generacion"
+        ],
+        "properties": {
+          "alerta_riesgo_id": {
+            "bsonType": "int"
+          },
+          "motivo": {
+            "bsonType": "string",
+            "enum": [
+              "NOTA_BAJA",
+              "INASISTENCIA",
+              "AMBOS"
+            ]
+          },
+          "estado": {
+            "bsonType": "string",
+            "enum": [
+              "ACTIVA",
+              "ATENDIDA",
+              "DESCARTADA"
+            ]
+          },
+          "fecha_generacion": {
+            "bsonType": "date"
+          }
+        }
+      }
+    },
+    "historial_asistencia_reciente": {
+      "bsonType": "array",
+      "maxItems": 10,
+      "items": {
+        "bsonType": "object",
+        "required": [
+          "fecha_sesion",
+          "estado"
+        ],
+        "properties": {
+          "fecha_sesion": {
+            "bsonType": "date"
+          },
+          "estado": {
+            "bsonType": "string",
+            "enum": [
+              "PRESENTE",
+              "AUSENTE",
+              "TARDANZA",
+              "JUSTIFICADO"
+            ]
+          }
+        }
+      }
+    },
+    "numero_matricula_curso": {
+      "bsonType": "int",
+      "minimum": 1,
+      "maximum": 4
+    },
+    "fecha_actualizacion": {
+      "bsonType": "date"
+    }
+  }
+}

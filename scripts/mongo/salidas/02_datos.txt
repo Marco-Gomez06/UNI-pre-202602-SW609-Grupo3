@@ -1,0 +1,3 @@
+﻿sesiones_tutoria insertados: 5
+seguimiento_riesgo insertados: 13
+sesiones_tutoria: 5  seguimiento_riesgo: 13

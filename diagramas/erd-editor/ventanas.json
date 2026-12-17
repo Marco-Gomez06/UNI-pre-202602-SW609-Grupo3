@@ -1,0 +1,26 @@
+{
+  "completo": {
+    "ancho": 3489,
+    "alto": 1694
+  },
+  "modulo1_estructura_academica": {
+    "ancho": 2245,
+    "alto": 1368
+  },
+  "modulo2_docentes_secciones_aulas": {
+    "ancho": 2410,
+    "alto": 1368
+  },
+  "modulo3_estudiantes_matricula": {
+    "ancho": 1959,
+    "alto": 1133
+  },
+  "modulo4_evaluacion_asistencia_riesgo": {
+    "ancho": 2419,
+    "alto": 1398
+  },
+  "modulo5_seguridad_auditoria": {
+    "ancho": 2009,
+    "alto": 1163
+  }
+}

@@ -1,0 +1,14 @@
+﻿-- Script: 05_volumen.sql
+-- Instancia: .\SQLEXPRESS
+-- Inicio: 17/12/2026 08:47:31  Fin: 17/12/2026 08:47:39
+-- Código de salida de sqlcmd: 0 (0 = sin errores)
+
+Changed database context to 'RutaAcademica'.
+tabla|filas
+-----|-----
+estudiante|6015
+seccion|314
+matricula|90048
+sesion_clase|822
+asistencia|240071
+demanda_insatisfecha|20013

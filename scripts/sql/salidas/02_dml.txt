@@ -1,0 +1,60 @@
+﻿-- Script: 02_dml.sql
+-- Instancia: .\SQLEXPRESS
+-- Inicio: 17/12/2026 08:47:29  Fin: 17/12/2026 08:47:29
+-- Código de salida de sqlcmd: 0 (0 = sin errores)
+
+Changed database context to 'RutaAcademica'.
+
+(10 rows affected)
+
+(3 rows affected)
+
+(3 rows affected)
+
+(10 rows affected)
+
+(10 rows affected)
+
+(4 rows affected)
+
+(2 rows affected)
+
+(5 rows affected)
+
+(3 rows affected)
+
+(4 rows affected)
+
+(4 rows affected)
+
+(8 rows affected)
+
+(5 rows affected)
+
+(5 rows affected)
+
+(5 rows affected)
+
+(8 rows affected)
+
+(9 rows affected)
+
+(8 rows affected)
+
+(18 rows affected)
+
+(3 rows affected)
+
+(3 rows affected)
+
+(3 rows affected)
+
+(3 rows affected)
+
+(2 rows affected)
+
+(1 rows affected)
+
+(3 rows affected)
+
+(3 rows affected)

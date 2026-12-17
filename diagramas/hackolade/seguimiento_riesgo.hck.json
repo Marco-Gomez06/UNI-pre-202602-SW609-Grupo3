@@ -1,0 +1,616 @@
+{
+  "modelName": "RutaAcademica — seguimiento_riesgo",
+  "collections": [
+    {
+      "collectionName": "seguimiento_riesgo",
+      "type": "object",
+      "properties": [
+        {
+          "name": "matricula_id",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "int32",
+          "GUID": "a6323de7-cf63-433a-b956-2515d2d3c762",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "required": true,
+          "minimum": 1
+        },
+        {
+          "name": "estudiante",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "document",
+          "GUID": "96180d24-e7ae-4e68-abd8-88b541ed9dc8",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "required": true,
+          "properties": [
+            {
+              "name": "estudiante_id",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "int32",
+              "GUID": "cb1c281f-092f-4c9b-a9b2-0f4396d13808",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true
+            },
+            {
+              "name": "codigo",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "37fc2784-f217-47dd-86d7-bbb46f161f18",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true
+            },
+            {
+              "name": "nombres",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "27e0dade-e4d1-40fe-a1a3-2a73dd236bfa",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true
+            },
+            {
+              "name": "apellidos",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "58492248-a54a-41ab-bbba-8bf6a9467203",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "seccion",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "document",
+          "GUID": "0715602a-34b4-4b53-a424-8ff284851f03",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "required": true,
+          "properties": [
+            {
+              "name": "seccion_id",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "int32",
+              "GUID": "7bc1d8c5-0ca9-4367-a07c-f8bf2d13b1bb",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true
+            },
+            {
+              "name": "curso_codigo",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "cad7c8ae-d6e1-478f-a315-e98310e80f4c",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true
+            },
+            {
+              "name": "curso_nombre",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "ed2d358d-02e3-4ba1-bcbb-62c606642afb",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true
+            },
+            {
+              "name": "codigo_seccion",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "b9485472-1e85-4622-a9bc-af75d980d627",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true
+            },
+            {
+              "name": "docente_nombres",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "5a0a0977-6100-46af-a455-1c2d166e1289",
+              "error": {
+                "name": false,
+                "code": false
+              }
+            },
+            {
+              "name": "docente_apellidos",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "d887cb25-1b53-4496-be21-230e5f1b051d",
+              "error": {
+                "name": false,
+                "code": false
+              }
+            }
+          ]
+        },
+        {
+          "name": "ciclo",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "document",
+          "GUID": "685b982c-f6fb-4a5b-8416-8c6dd8ee1034",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "required": true,
+          "properties": [
+            {
+              "name": "ciclo_academico_id",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "int32",
+              "GUID": "90eba722-16d4-4380-9b34-89f55a27a434",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true
+            },
+            {
+              "name": "periodo",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "f0fe3a4e-50a3-40b9-b04c-d75341983235",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true,
+              "pattern": "^[0-9]{4}-[12]$"
+            }
+          ]
+        },
+        {
+          "name": "indicador",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "document",
+          "GUID": "a3e8561e-2800-4a04-a258-e64b8b6ea804",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "required": true,
+          "properties": [
+            {
+              "name": "nota_promedio_parcial",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "decimal128",
+              "GUID": "5e19af2a-ecaa-47d8-9173-96be635fc994",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "nullable": true
+            },
+            {
+              "name": "porcentaje_asistencia",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "numeric",
+              "mode": "decimal128",
+              "GUID": "285e49a1-e816-4cab-8f28-a61da45bf837",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "nullable": true
+            },
+            {
+              "name": "nivel_riesgo",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "da28ccb2-abb4-463a-96ab-fc8bbb0058d4",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true,
+              "enum": [
+                "BAJO",
+                "MEDIO",
+                "ALTO"
+              ]
+            },
+            {
+              "name": "fecha_calculo",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "date",
+              "GUID": "5413f59f-0b0b-403d-8996-6eac807a54e4",
+              "error": {
+                "name": false,
+                "code": false
+              },
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "alertas",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "array",
+          "GUID": "f8fae0c7-7b4b-45ad-aeca-15980ce32596",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "required": true,
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "document",
+              "GUID": "9f79f14b-97f8-4267-b73d-653651819887",
+              "properties": [
+                {
+                  "name": "alerta_riesgo_id",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "numeric",
+                  "mode": "int32",
+                  "GUID": "52070d42-0126-4112-bf9c-9ce2f8dbaf84",
+                  "error": {
+                    "name": false,
+                    "code": false
+                  }
+                },
+                {
+                  "name": "motivo",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "string",
+                  "GUID": "ca9684c0-4b23-49a9-8d7c-d36bc6026656",
+                  "error": {
+                    "name": false,
+                    "code": false
+                  },
+                  "required": true,
+                  "enum": [
+                    "NOTA_BAJA",
+                    "INASISTENCIA",
+                    "AMBOS"
+                  ]
+                },
+                {
+                  "name": "estado",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "string",
+                  "GUID": "4ab1a837-10c5-4908-a2c9-d36dc9c792cc",
+                  "error": {
+                    "name": false,
+                    "code": false
+                  },
+                  "required": true,
+                  "enum": [
+                    "ACTIVA",
+                    "ATENDIDA",
+                    "DESCARTADA"
+                  ]
+                },
+                {
+                  "name": "fecha_generacion",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "date",
+                  "GUID": "3f1d8d41-a9c2-423e-97d2-a996f6902fbf",
+                  "error": {
+                    "name": false,
+                    "code": false
+                  },
+                  "required": true
+                }
+              ],
+              "arrayItem": true
+            }
+          ]
+        },
+        {
+          "name": "historial_asistencia_reciente",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "array",
+          "GUID": "923a3468-a292-437a-a437-e8eb6f71b50a",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "required": true,
+          "maxItems": 10,
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "document",
+              "GUID": "39b51899-948e-46b3-9cbc-bc3c1fa77bdc",
+              "properties": [
+                {
+                  "name": "fecha_sesion",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "date",
+                  "GUID": "51701d72-51a8-4a5f-a794-88cba9eef26b",
+                  "error": {
+                    "name": false,
+                    "code": false
+                  },
+                  "required": true
+                },
+                {
+                  "name": "estado",
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "string",
+                  "GUID": "2b3b914b-65c2-4053-9584-e8340f1b7f08",
+                  "error": {
+                    "name": false,
+                    "code": false
+                  },
+                  "required": true,
+                  "enum": [
+                    "PRESENTE",
+                    "AUSENTE",
+                    "TARDANZA",
+                    "JUSTIFICADO"
+                  ]
+                }
+              ],
+              "arrayItem": true
+            }
+          ]
+        },
+        {
+          "name": "numero_matricula_curso",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "numeric",
+          "mode": "int32",
+          "GUID": "e0079ac1-1ab9-4f7b-b068-f3f58aac2ee8",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "required": true,
+          "minimum": 1,
+          "maximum": 4
+        },
+        {
+          "name": "fecha_actualizacion",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "date",
+          "GUID": "7b732fda-1a35-468f-92f6-0eccf7ac77e5",
+          "error": {
+            "name": false,
+            "code": false
+          },
+          "required": true
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "properties": [],
+        "GUID": "fa6b9ec0-f4a2-4744-8069-da17ba656348"
+      },
+      "isActivated": true,
+      "additionalProperties": false,
+      "validationLevel": "Strict",
+      "validationAction": "Error",
+      "storageEngineName": "WiredTiger",
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "0fe75895-fc75-4122-b856-1f3725263081",
+      "bucketId": "9f9cb898-a5dd-4cc1-ba0b-3806351665fe",
+      "description": "Documento de seguimiento de riesgo académico"
+    }
+  ],
+  "buckets": [
+    {
+      "name": "ruta_academica",
+      "type": "bucket",
+      "collectionIds": [
+        "0fe75895-fc75-4122-b856-1f3725263081"
+      ],
+      "backgroundColor": {
+        "r": 129,
+        "g": 212,
+        "b": 250,
+        "a": 1
+      },
+      "show": true,
+      "isActivated": true,
+      "GUID": "9f9cb898-a5dd-4cc1-ba0b-3806351665fe"
+    }
+  ],
+  "views": [],
+  "relationships": [],
+  "users": [],
+  "diagramViews": [],
+  "idToNameHashTable": {
+    "9f9cb898-a5dd-4cc1-ba0b-3806351665fe": "ruta_academica",
+    "0fe75895-fc75-4122-b856-1f3725263081": "seguimiento_riesgo",
+    "a6323de7-cf63-433a-b956-2515d2d3c762": "matricula_id",
+    "96180d24-e7ae-4e68-abd8-88b541ed9dc8": "estudiante",
+    "cb1c281f-092f-4c9b-a9b2-0f4396d13808": "estudiante_id",
+    "37fc2784-f217-47dd-86d7-bbb46f161f18": "codigo",
+    "27e0dade-e4d1-40fe-a1a3-2a73dd236bfa": "nombres",
+    "58492248-a54a-41ab-bbba-8bf6a9467203": "apellidos",
+    "0715602a-34b4-4b53-a424-8ff284851f03": "seccion",
+    "7bc1d8c5-0ca9-4367-a07c-f8bf2d13b1bb": "seccion_id",
+    "cad7c8ae-d6e1-478f-a315-e98310e80f4c": "curso_codigo",
+    "ed2d358d-02e3-4ba1-bcbb-62c606642afb": "curso_nombre",
+    "b9485472-1e85-4622-a9bc-af75d980d627": "codigo_seccion",
+    "5a0a0977-6100-46af-a455-1c2d166e1289": "docente_nombres",
+    "d887cb25-1b53-4496-be21-230e5f1b051d": "docente_apellidos",
+    "685b982c-f6fb-4a5b-8416-8c6dd8ee1034": "ciclo",
+    "90eba722-16d4-4380-9b34-89f55a27a434": "ciclo_academico_id",
+    "f0fe3a4e-50a3-40b9-b04c-d75341983235": "periodo",
+    "a3e8561e-2800-4a04-a258-e64b8b6ea804": "indicador",
+    "5e19af2a-ecaa-47d8-9173-96be635fc994": "nota_promedio_parcial",
+    "285e49a1-e816-4cab-8f28-a61da45bf837": "porcentaje_asistencia",
+    "da28ccb2-abb4-463a-96ab-fc8bbb0058d4": "nivel_riesgo",
+    "5413f59f-0b0b-403d-8996-6eac807a54e4": "fecha_calculo",
+    "f8fae0c7-7b4b-45ad-aeca-15980ce32596": "alertas",
+    "9f79f14b-97f8-4267-b73d-653651819887": "",
+    "52070d42-0126-4112-bf9c-9ce2f8dbaf84": "alerta_riesgo_id",
+    "ca9684c0-4b23-49a9-8d7c-d36bc6026656": "motivo",
+    "4ab1a837-10c5-4908-a2c9-d36dc9c792cc": "estado",
+    "3f1d8d41-a9c2-423e-97d2-a996f6902fbf": "fecha_generacion",
+    "923a3468-a292-437a-a437-e8eb6f71b50a": "historial_asistencia_reciente",
+    "39b51899-948e-46b3-9cbc-bc3c1fa77bdc": "",
+    "51701d72-51a8-4a5f-a794-88cba9eef26b": "fecha_sesion",
+    "2b3b914b-65c2-4053-9584-e8340f1b7f08": "estado",
+    "e0079ac1-1ab9-4f7b-b068-f3f58aac2ee8": "numero_matricula_curso",
+    "7b732fda-1a35-468f-92f6-0eccf7ac77e5": "fecha_actualizacion"
+  },
+  "definitions": {
+    "type": "definitions",
+    "properties": [],
+    "GUID": "b1e19a9b-3d89-4425-ba4e-4c1df604e85e"
+  },
+  "polyglotDefinitions": {
+    "type": "polyglotDefinitions",
+    "properties": [],
+    "GUID": "62049932-f80f-41f0-b4ac-6ac885b26dc1"
+  },
+  "externalDefinitions": {
+    "type": "externalDefinitions",
+    "properties": [],
+    "GUID": "cfa12273-972f-40ca-b8f2-3e17d7095fba"
+  },
+  "sources": [],
+  "decorativeSymbols": [],
+  "businessGlossaries": [],
+  "businessGlossaryTerms": [],
+  "dbVersion": "v8.x",
+  "dbVendor": "MongoDB",
+  "appTarget": "MONGODB",
+  "creationTS": "2026-12-17T04:09:57.332Z",
+  "GUID": "cf3d8917-8afe-4170-8dd9-62d2dbc00732",
+  "isLineageEnabled": false,
+  "lastModifTS": "2026-12-17T04:11:08.345Z",
+  "persistenceSchemaVersion": "9",
+  "isCreatedByPlugin": true,
+  "pluginInformation": {
+    "pluginEngineVersion": "1.0.0"
+  },
+  "applicationInformation": {
+    "version": "9.0.4"
+  },
+  "hackoladeMeta": {},
+  "settings": {
+    "centralPane": {
+      "dbLevel": {
+        "erd": [
+          {
+            "GUID": "0fe75895-fc75-4122-b856-1f3725263081",
+            "x": 1104,
+            "y": 1104,
+            "width": 327,
+            "height": 630,
+            "color": {}
+          }
+        ],
+        "erdDefinitions": {
+          "erd": [],
+          "rootPath": [],
+          "entities": [],
+          "decorativeSymbols": []
+        },
+        "buckets": [
+          {
+            "x": 1040,
+            "y": 1040,
+            "GUID": "9f9cb898-a5dd-4cc1-ba0b-3806351665fe"
+          }
+        ],
+        "collapsedNodes": [],
+        "activeRelationship": "",
+        "activeRelationshipFields": {
+          "childField": [],
+          "parentField": []
+        },
+        "selectedCollections": [],
+        "displayColorPicker": false,
+        "graphView": {
+          "erd": [],
+          "buckets": [],
+          "decorativeSymbols": [],
+          "forceLayout": true,
+          "defaultLinkLength": 300
+        },
+        "diagramViews": [],
+        "decorativeSymbols": [],
+        "nestedCollectionsLayout": "horizontal",
+        "options": [
+          {
+            "autoWidth": true,
+            "autoHeight": true,
+            "GUID": "0fe75895-fc75-4122-b856-1f3725263081"
+          }
+        ],
+        "relationshipUpdateDisabled": false
+      },
+      "collectionLevel": {},
+      "changed": false
+    },
+    "dtDiagram": {
+      "collapsedNodes": [],
+      "shouldDistributeCollections": false
+    }
+  }
+}

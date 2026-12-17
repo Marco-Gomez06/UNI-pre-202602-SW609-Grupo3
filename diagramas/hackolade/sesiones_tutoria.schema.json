@@ -1,0 +1,169 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "bsonType": "object",
+  "title": "Documento de sesiones de tutoría",
+  "required": [
+    "asignacion_tutor_id",
+    "ciclo_academico",
+    "tutor",
+    "estudiante",
+    "fecha_asignacion",
+    "estado_asignacion",
+    "sesiones",
+    "total_sesiones"
+  ],
+  "properties": {
+    "asignacion_tutor_id": {
+      "bsonType": "int",
+      "minimum": 1,
+      "description": "ID de la asignación de tutor en SQL Server."
+    },
+    "ciclo_academico": {
+      "bsonType": "object",
+      "required": [
+        "ciclo_academico_id",
+        "periodo",
+        "fecha_inicio",
+        "fecha_fin"
+      ],
+      "properties": {
+        "ciclo_academico_id": {
+          "bsonType": "int"
+        },
+        "periodo": {
+          "bsonType": "string",
+          "pattern": "^[0-9]{4}-[12]$"
+        },
+        "fecha_inicio": {
+          "bsonType": "date"
+        },
+        "fecha_fin": {
+          "bsonType": "date"
+        }
+      }
+    },
+    "tutor": {
+      "bsonType": "object",
+      "required": [
+        "docente_id",
+        "codigo",
+        "nombres",
+        "apellidos"
+      ],
+      "properties": {
+        "docente_id": {
+          "bsonType": "int"
+        },
+        "codigo": {
+          "bsonType": "string"
+        },
+        "nombres": {
+          "bsonType": "string"
+        },
+        "apellidos": {
+          "bsonType": "string"
+        },
+        "correo_institucional": {
+          "bsonType": "string"
+        }
+      }
+    },
+    "estudiante": {
+      "bsonType": "object",
+      "required": [
+        "estudiante_id",
+        "codigo",
+        "nombres",
+        "apellidos",
+        "ciclo_actual",
+        "estado_academico"
+      ],
+      "properties": {
+        "estudiante_id": {
+          "bsonType": "int"
+        },
+        "codigo": {
+          "bsonType": "string"
+        },
+        "nombres": {
+          "bsonType": "string"
+        },
+        "apellidos": {
+          "bsonType": "string"
+        },
+        "correo_institucional": {
+          "bsonType": "string"
+        },
+        "plan_estudio": {
+          "bsonType": "string"
+        },
+        "ciclo_actual": {
+          "bsonType": "int",
+          "minimum": 1
+        },
+        "estado_academico": {
+          "bsonType": "string",
+          "enum": [
+            "REGULAR",
+            "REPITENCIA_2",
+            "REPITENCIA_3",
+            "SEPARADO"
+          ]
+        }
+      }
+    },
+    "fecha_asignacion": {
+      "bsonType": "date"
+    },
+    "estado_asignacion": {
+      "bsonType": "string",
+      "enum": [
+        "VIGENTE",
+        "FINALIZADA"
+      ]
+    },
+    "sesiones": {
+      "bsonType": "array",
+      "items": {
+        "bsonType": "object",
+        "required": [
+          "fecha",
+          "duracion_minutos",
+          "temas_tratados"
+        ],
+        "properties": {
+          "sesion_tutoria_id": {
+            "bsonType": "int"
+          },
+          "fecha": {
+            "bsonType": "date"
+          },
+          "duracion_minutos": {
+            "bsonType": "int",
+            "minimum": 15
+          },
+          "temas_tratados": {
+            "bsonType": "string",
+            "minLength": 1
+          },
+          "compromisos": {
+            "bsonType": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "total_sesiones": {
+      "bsonType": "int",
+      "minimum": 0
+    },
+    "fecha_ultima_sesion": {
+      "bsonType": [
+        "date",
+        "null"
+      ]
+    }
+  }
+}

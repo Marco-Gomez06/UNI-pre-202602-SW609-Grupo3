@@ -1,0 +1,16 @@
+{
+  "name": "rutaacademica-entregables-tf1",
+  "private": true,
+  "description": "Genera los entregables del TF1 (informe, informe de participación y presentación) a partir de los .md del repositorio",
+  "dependencies": {
+    "docx": "9.17.0",
+    "marked": "14.1.4",
+    "mermaid": "11.17.2",
+    "pptxgenjs": "4.0.1",
+    "puppeteer-core": "26.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-icons": "5.7.0",
+    "sharp": "0.35.6"
+  }
+}

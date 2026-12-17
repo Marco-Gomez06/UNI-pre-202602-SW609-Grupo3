@@ -1,0 +1,34 @@
+﻿@@PREPARAR
+Changed database context to 'RutaAcademica'.
+paso|reserva_andrea|mensaje
+----|--------------|-------
+Preparación|13|Vacante reservada hasta las 10:15.
+paso|seccion_id|vacantes_disponibles
+----|----------|--------------------
+Preparación|4|1
+@@CONFIRMAR
+Changed database context to 'RutaAcademica'.
+escenario|sesion|resultado|mensaje|inicio|fin|duracion_ms
+---------|------|---------|-------|------|---|-----------
+CONFIRMAR|Sesión A|1|Matrícula confirmada (vez n.° 1 en el curso).|08:47:41.728|08:47:47.268|5540
+Changed database context to 'RutaAcademica'.
+escenario|sesion|resultado|mensaje|inicio|fin|duracion_ms
+---------|------|---------|-------|------|---|-----------
+CONFIRMAR|Sesión B|0|La reserva no está activa (ya fue confirmada, vencida o cancelada).|08:47:42.731|08:47:47.268|4537
+@@RESERVAR
+Changed database context to 'RutaAcademica'.
+escenario|sesion|resultado|mensaje|inicio|fin|duracion_ms
+---------|------|---------|-------|------|---|-----------
+RESERVAR|Sesión A|1|Vacante reservada hasta las 10:15.|08:47:47.629|08:47:52.699|5070
+Changed database context to 'RutaAcademica'.
+escenario|sesion|resultado|mensaje|inicio|fin|duracion_ms
+---------|------|---------|-------|------|---|-----------
+RESERVAR|Sesión B|0|No quedan vacantes: el intento se registró como demanda insatisfecha.|08:47:48.641|08:47:52.711|4070
+@@VERIFICAR
+Changed database context to 'RutaAcademica'.
+escenario|reserva_vacante_id|estado_reserva|matriculas_creadas
+---------|------------------|--------------|------------------
+CONFIRMAR|13|CONFIRMADA|1
+escenario|vacantes_disponibles|reservas_creadas|demanda_registrada
+---------|--------------------|----------------|------------------
+RESERVAR|0|1|1
